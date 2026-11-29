@@ -155,6 +155,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "jakeschincariol/youtube-agent-skill": {
+    "score": 49,
+    "risk_score": 51,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": "2026-09-16",
+    "scanned_at": "2026-11-29",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
   "jakubkrehel/skills": {
     "score": 6,
     "risk_score": 94,
@@ -199,6 +211,18 @@
     "findings": 0,
     "pushed_at": "2026-11-23",
     "scanned_at": "2026-11-28",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
+  "kaomei/stickman-video-director": {
+    "score": 0,
+    "risk_score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": "2026-11-28",
+    "scanned_at": "2026-11-29",
     "scanner": "NVIDIA/SkillSpector",
     "scanner_version": "2.13.7",
     "mode": "static"
@@ -287,6 +311,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "ningzimu/codex-ppt-skill": {
+    "score": 0,
+    "risk_score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": "2026-11-16",
+    "scanned_at": "2026-11-29",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
   "obsidianmd/obsidian-skills": {
     "score": 32,
     "risk_score": 68,
@@ -311,6 +347,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "op7418/guizang-social-card-skill": {
+    "score": 0,
+    "risk_score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": "2026-10-30",
+    "scanned_at": "2026-11-29",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
   "op7418/humanizer-zh": {
     "score": 45,
     "risk_score": 55,
@@ -323,6 +371,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "remotion-dev/skills": {
+    "score": 0,
+    "risk_score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": "2026-11-24",
+    "scanned_at": "2026-11-29",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
   "revfactory/harness": {
     "score": 36,
     "risk_score": 64,
@@ -331,6 +391,18 @@
     "findings": 0,
     "pushed_at": "2026-09-28",
     "scanned_at": "2026-11-28",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
+  "scrapecreators/social-media-research-skills": {
+    "score": 17,
+    "risk_score": 83,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": "2026-08-26",
+    "scanned_at": "2026-11-29",
     "scanner": "NVIDIA/SkillSpector",
     "scanner_version": "2.13.7",
     "mode": "static"

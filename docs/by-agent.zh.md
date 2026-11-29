@@ -40,8 +40,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -214,12 +214,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -898,8 +898,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -1150,17 +1150,17 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[DSH TUI](https://github.com/ccch1mneyyy/dsh-TUI)** | `Plugin` | DeepSeek Harness 生态的高性能终端 UI 插件，具备低占用、流畅鼠标交互与预设配置能力。 | `DeepSeek Harness` `Claude Code` | — | ⭐ 8.4k<br><sub>2026-11-29</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill)** | `Skill` | 面向小红书图文卡片与微信公众号封面的生成技能，内置 28 种排版与 10 套主题，支持 HTML 转 PNG 渲染。 | `Claude Code` `Codex` | — | ⭐ 8.3k<br><sub>2026-10-30</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill)** | `Skill` | 面向小红书图文卡片与微信公众号封面的生成技能，内置 28 种排版与 10 套主题，支持 HTML 转 PNG 渲染。 | `Claude Code` `Codex` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-10-30</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
-| **[YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill)** | `Skill` | 包含 11 项 YouTube 频道运营技能的套件，涵盖开场钩子评分、标题封面校验、完播率分析与短视频切片。 | `Claude Code` | — | ⭐ 8.0k<br><sub>2026-09-16</sub> |
+| **[YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill)** | `Skill` | 包含 11 项 YouTube 频道运营技能的套件，涵盖开场钩子评分、标题封面校验、完播率分析与短视频切片。 | `Claude Code` | 🔴 49/100 | ⭐ 8.0k<br><sub>2026-09-16</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
 | **[Geo-Sleuth](https://github.com/Oldcircle/geo-sleuth)** | `Skill` | 结合 OpenStreetMap 几何特征、地形天际线、卫星图与街景进行照片地理位置溯源的 OSINT 技能。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | ⭐ 7.8k<br><sub>2026-11-29</sub> |
 | **[UZI Skill](https://github.com/wbh604/UZI-Skill)** | `Plugin` | 面向 A 股、港股与美股的量化投研插件，集成 66 位投资大师角色、180 条量化规则与 17 种机构分析方法。 | `Claude Code` `Codex` `Cursor` `OpenCode` `+1` | — | ⭐ 7.7k<br><sub>2026-11-23</sub> |
@@ -2138,8 +2138,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -2356,13 +2356,13 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill)** | `Skill` | 面向小红书图文卡片与微信公众号封面的生成技能，内置 28 种排版与 10 套主题，支持 HTML 转 PNG 渲染。 | `Claude Code` `Codex` | — | ⭐ 8.3k<br><sub>2026-10-30</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Guizang Social Card Skill](https://github.com/op7418/guizang-social-card-skill)** | `Skill` | 面向小红书图文卡片与微信公众号封面的生成技能，内置 28 种排版与 10 套主题，支持 HTML 转 PNG 渲染。 | `Claude Code` `Codex` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-10-30</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -3158,8 +3158,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -3362,12 +3362,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -4077,8 +4077,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -4268,12 +4268,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -4966,8 +4966,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -5157,12 +5157,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -5850,8 +5850,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -6034,12 +6034,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -6718,8 +6718,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -6901,12 +6901,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -7590,8 +7590,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -7765,12 +7765,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -8441,8 +8441,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -8620,13 +8620,13 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[DSH TUI](https://github.com/ccch1mneyyy/dsh-TUI)** | `Plugin` | DeepSeek Harness 生态的高性能终端 UI 插件，具备低占用、流畅鼠标交互与预设配置能力。 | `DeepSeek Harness` `Claude Code` | — | ⭐ 8.4k<br><sub>2026-11-29</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -9302,8 +9302,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -9476,12 +9476,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -10148,8 +10148,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -10322,12 +10322,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
@@ -10994,8 +10994,8 @@
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | `Skill` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** `官方` | `Skill` | Trail of Bits 开源的安全审计技能集，涵盖 CodeQL/Semgrep 静态分析、变体分析与修复验证。 | `Claude Code` `通用` | — | ⭐ 8.5k<br><sub>2026-11-27</sub> |
 | **[Honcho](https://github.com/plastic-labs/honcho)** `官方` | `工具` | Plastic Labs 官方有状态代理记忆库与 CLI/MCP 工具套件，为多端编码代理提供持续学习与记忆能力。 | `通用` `Claude Code` `Cursor` `DeepSeek Harness` | — | ⭐ 8.3k<br><sub>2026-11-25</sub> |
-| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-24</sub> |
-| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | — | ⭐ 8.2k<br><sub>2026-08-26</sub> |
+| **[Remotion Agent Skills](https://github.com/remotion-dev/skills)** `官方` | `Skill` | Remotion 官方维护的 Agent 技能集合，用于以 React 代码化方式创作和渲染编程视频。 | `通用` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-24</sub> |
+| **[Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills)** `官方` | `Skill` | 跨平台社媒调研技能包，支持爆款挖掘、评论区洞察、竞品拆解与广告库分析，覆盖 TikTok、IG、YouTube 与 X。 | `Claude Code` `Cursor` `通用` | 🔴 17/100 | ⭐ 8.2k<br><sub>2026-08-26</sub> |
 | **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** `官方` | `MCP` | Firecrawl 官方 MCP 服务器，为 AI Agent 提供联网搜索、网页抓取、整站爬取与结构化数据抽取能力。<br>`npx -y firecrawl-mcp` | `通用` | — | ⭐ 7.9k<br><sub>2026-11-27</sub> |
 | **[Browser MCP](https://github.com/BrowserMCP/mcp)** `官方` | `MCP` | 结合浏览器插件的 MCP 服务器，让 AI Agent 复用本地浏览器登录态完成网页操作与自动化任务。<br>`npx -y @browsermcp/mcp@latest` | `通用` | — | ⭐ 7.4k<br><sub>2026-11-12</sub> |
 | **[Internet Court Skill](https://github.com/internet-court/internet-court-skill)** `官方` | `Skill` | 面向 Agent 间交易的开放信任层技能，覆盖自然语言授权、ERC-7710 权限委托、x402 支付、托管与争议仲裁。 | `通用` `Claude Code` | — | ⭐ 7.2k<br><sub>2026-11-24</sub> |
@@ -11168,12 +11168,12 @@
 | **[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)** | `Skill` | 基于 520 万字语料统计研究的去 AI 味写作技能，精准检测并改写机械化表达，还原自然文风。 | `通用` | 🔴 34/100 | ⭐ 9.3k<br><sub>2026-11-11</sub> |
 | **[UB Mode](https://github.com/unclebob/ub-mode)** | `Skill` | 由 Uncle Bob 推出的软件工艺 Agent 技能，引导编码代理遵循整洁代码、TDD 与严谨架构原则。 | `通用` | 🔴 38/100 | ⭐ 9.0k<br><sub>2026-11-02</sub> |
 | **[Oh Story Web Novel Skills](https://github.com/zenstory-ai/oh-story-claudecode)** | `Skill` | 网文写作全流程 Agent 技能包，覆盖扫榜拆文、大纲细纲、连载伏笔追踪、去 AI 味与封面生成。 | `Claude Code` `Codex` `Antigravity` `通用` | — | ⭐ 9.0k<br><sub>2026-11-29</sub> |
-| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | — | ⭐ 9.0k<br><sub>2026-11-28</sub> |
+| **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** | `Skill` | 将脚本一键制作成火柴人动画解说视频的 Agent 技能，内置 20+ 风格、配音、字幕与音效生成。 | `通用` `Claude Code` `Codex` | 🔴 0/100 | ⭐ 9.0k<br><sub>2026-11-28</sub> |
 | **[MengTo Design Skills](https://github.com/MengTo/Skills)** | `Skill` | 由 Meng To 整理的界面设计与构建技能集，帮助设计师和开发者借助编码代理打造高质感应用界面。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 8.6k<br><sub>2026-11-29</sub> |
 | **[Google Maps Scraper Skill](https://github.com/gosom/google-maps-scraper)** | `Skill` | 高性能 Google Maps 商家数据采集工具与技能，支持提取地址、电话、评分、经纬度与评论信息。 | `Claude Code` `Codex` `通用` | — | ⭐ 8.5k<br><sub>2026-11-28</sub> |
 | **[Seedance 2.0 Filmmaking](https://github.com/Emily2040/seedance-2.0)** | `Skill` | 面向 Seedance 2.0 的四模态 AI 影视制作流水线与提示词编排技能集。 | `通用` | — | ⭐ 8.3k<br><sub>2026-10-03</sub> |
 | **[Handraw Style](https://github.com/yang0/handraw-style)** | `Skill` | 收录 200+ 种编号手绘风格、配色与版式模板的双语提示词画廊 Agent 技能。 | `通用` | — | ⭐ 8.3k<br><sub>2026-11-27</sub> |
-| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | — | ⭐ 8.3k<br><sub>2026-11-16</sub> |
+| **[Codex PPT Skill](https://github.com/ningzimu/codex-ppt-skill)** | `Skill` | 基于 GPT-Image-2 生成高视觉表现力 PPT 演示文稿的技能，兼容 Codex 及主流 Agent 工具。 | `通用` `Codex` `Claude Code` | 🔴 0/100 | ⭐ 8.3k<br><sub>2026-11-16</sub> |
 | **[Product Manager Skills (Dean Peters)](https://github.com/deanpeters/Product-Manager-Skills)** | `Skill` | 产品经理技能库，涵盖需求探索、优先级排序、PRD 撰写、路线图规划与 SaaS 指标分析。 | `Claude Code` `通用` | — | ⭐ 8.2k<br><sub>2026-11-13</sub> |
 | **[Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill)** | `Skill` | 系统化 Logo 设计技能，包含矢量 SVG 工艺规范、评测工具及 1400+ 品牌标识参考库。 | `通用` `Claude Code` `Gemini CLI` `Codex` | — | ⭐ 8.0k<br><sub>2026-11-13</sub> |
 | **[Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion)** | `Skill` | 艺术动画生成技能，提供 35 种艺术风格与 9 种解说动画语法，用代码驱动画面动态呈现。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.9k<br><sub>2026-11-28</sub> |
