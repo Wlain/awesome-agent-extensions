@@ -380,6 +380,7 @@
 | **[Ocean Watch](https://github.com/westng/ocean-watch)** | 巨量引擎营销、巨量千川投放与巨量星图账号授权管理插件，集成多渠道技能、40+ MCP 工具与 Go CLI。 | `Claude Code` `Codex` `DeepSeek Harness` | `marketing` `ocean-engine` `qianchuan` | — | ⭐ 26<br><sub>2026-11-28</sub> |
 | **[Growth Kit](https://github.com/kanaerulabs/growth-kit)** | 面向 Claude Code 的内容营销与增长自动化插件套件，覆盖 SEO、文案撰写与推广工作流。 | `Claude Code` | `marketing` `growth` `content` | — | ⭐ 15<br><sub>2026-02-02</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | 基于 Curviate CLI 的 LinkedIn 自动化插件与技能套件，覆盖人脉检索、消息、发帖及招聘等工作流。 | `通用` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | `video-editing` `timeline` `local-first` | — | — |
 
 ## 安全与合规
 

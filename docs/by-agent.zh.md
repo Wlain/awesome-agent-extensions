@@ -6,7 +6,7 @@
 
 > 🛡️ 安全分由官方 GitHub Actions 使用 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 自动扫描生成（满分 100，越高越安全：🟢 80–100 · 🟡 50–79 · 🔴 0–49），不可手动提交。
 
-## 通用 (838)
+## 通用 (839)
 
 最佳实践：[通用 AI Agent 最佳实践 (4)](guides.zh.md#通用-ai-agent-最佳实践)
 
@@ -848,10 +848,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Claude Code (1232)
+## Claude Code (1233)
 
 安装参考：`/plugin install <owner>/<repo>`
 
@@ -2088,11 +2089,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Claude Bible (rules-as-files)](https://github.com/tonydzi/claude-bible)** | `Plugin` | 将团队与 AI Agent 的规则按“一条规则一个 Markdown 文件”管理，并在 CLAUDE.md 或 AGENTS.md 中保留索引，附带被否决决策日志。MIT 许可。<br>`/plugin marketplace add tonydzi/claude-bible` | `Claude Code` | 🔴 6/100 | — |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
 
-## Codex (1012)
+## Codex (1013)
 
 安装参考：`npx skills add <owner>/<repo>`
 
@@ -3110,10 +3112,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Cursor (914)
+## Cursor (915)
 
 最佳实践：[Cursor 最佳实践 (4)](guides.zh.md#cursor-最佳实践)
 
@@ -4031,10 +4034,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Gemini CLI (884)
+## Gemini CLI (885)
 
 最佳实践：[Gemini CLI 最佳实践 (3)](guides.zh.md#gemini-cli-最佳实践)
 
@@ -4922,10 +4926,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## OpenCode (877)
+## OpenCode (878)
 
 最佳实践：[OpenCode 最佳实践 (3)](guides.zh.md#opencode-最佳实践)
 
@@ -5806,10 +5811,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Antigravity (860)
+## Antigravity (861)
 
 最佳实践：[Antigravity 最佳实践 (4)](guides.zh.md#antigravity-最佳实践)
 
@@ -6673,10 +6679,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## GitHub Copilot (864)
+## GitHub Copilot (865)
 
 最佳实践：[GitHub Copilot 最佳实践 (4)](guides.zh.md#github-copilot-最佳实践)
 
@@ -7544,10 +7551,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Windsurf (844)
+## Windsurf (845)
 
 最佳实践：[Windsurf 最佳实践 (4)](guides.zh.md#windsurf-最佳实践)
 
@@ -8395,10 +8403,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## DeepSeek Harness (853)
+## DeepSeek Harness (854)
 
 最佳实践：[DeepSeek Harness 最佳实践 (3)](guides.zh.md#deepseek-harness-最佳实践)
 
@@ -9255,10 +9264,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Kiro (838)
+## Kiro (839)
 
 最佳实践：[Kiro 最佳实践 (5)](guides.zh.md#kiro-最佳实践)
 
@@ -10100,10 +10110,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Cline (838)
+## Cline (839)
 
 最佳实践：[Cline 最佳实践 (4)](guides.zh.md#cline-最佳实践)
 
@@ -10945,10 +10956,11 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 
-## Pi (838)
+## Pi (839)
 
 最佳实践：[Pi 最佳实践 (4)](guides.zh.md#pi-最佳实践)
 
@@ -11790,6 +11802,7 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | `Plugin` | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 

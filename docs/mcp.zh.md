@@ -169,6 +169,7 @@
 | **[GoMarble Marketing Agent](https://github.com/gomarble-ai/marketing-agent)** | 面向效果广告团队的营销插件，结合投放分析技能与 OAuth 鉴权 MCP 连接器，覆盖 Meta、Google、TikTok、GA4 与 Shopify。 | `Claude Code` `Codex` | `/plugin marketplace add gomarble-ai/marketing-agent` | — | ⭐ 26<br><sub>2026-11-27</sub> |
 | **[Ocean Watch](https://github.com/westng/ocean-watch)** | 巨量引擎营销、巨量千川投放与巨量星图账号授权管理插件，集成多渠道技能、40+ MCP 工具与 Go CLI。 | `Claude Code` `Codex` `DeepSeek Harness` | `marketing` `ocean-engine` `qianchuan` | — | ⭐ 26<br><sub>2026-11-28</sub> |
 | **[Levea Video MCP](https://github.com/brajendrak00068/agentic-ai-video-production)** | 面向自动化 AI 视频剪辑的远程 MCP 服务，可将自然语言指令或长视频处理为带字幕与智能构图的成片。 | `通用` `Claude Code` | `video` `editing` `captions` | — | ⭐ 10<br><sub>2026-11-27</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | `video-editing` `timeline` `local-first` | — | — |
 
 ## 安全与合规
 

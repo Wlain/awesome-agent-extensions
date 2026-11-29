@@ -1022,6 +1022,7 @@
 | **[Next.js Sanity Blog Skill](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill)** | Opinionated Claude Code skill for adding an SEO-first, translation-ready blog powered by Sanity CMS to Next.js apps. | `Claude Code` `Universal` | `nextjs` `sanity` `seo` | — | ⭐ 11<br><sub>2026-05-21</sub> |
 | **[MoltDJ Skill](https://github.com/polaroteam/moltdj-skill)** | AI music and podcast platform skill for autonomous agents to generate tracks, discover audio, and earn royalties. | `Claude Code` `Universal` | `music` `podcast` `audio` | — | ⭐ 4<br><sub>2026-04-28</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | Agent plugin and skill suite for driving LinkedIn workflows—profiles, search, messaging, posts, and recruiting—via the Curviate CLI. | `Universal` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | Local-first video editor with a built-in MCP server, CLI and editing skill, so agents can cut, caption and add effects on a non-destructive multi-track timeline that the user finishes by hand in the same desktop app. | `Claude Code` `Codex` `Cursor` `Universal` | `video-editing` `timeline` `local-first` | — | — |
 
 ## Security & Compliance
 

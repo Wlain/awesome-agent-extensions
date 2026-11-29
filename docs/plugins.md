@@ -380,6 +380,7 @@
 | **[Ocean Watch](https://github.com/westng/ocean-watch)** | Ocean Engine marketing, Qianchuan ads, and Xingtu account plugin bundling channel skills, 40+ MCP tools, and a Go CLI. | `Claude Code` `Codex` `DeepSeek Harness` | `marketing` `ocean-engine` `qianchuan` | — | ⭐ 26<br><sub>2026-11-28</sub> |
 | **[Growth Kit](https://github.com/kanaerulabs/growth-kit)** | Content marketing and growth automation plugin toolkit for Claude Code covering SEO, copywriting, and campaign workflows. | `Claude Code` | `marketing` `growth` `content` | — | ⭐ 15<br><sub>2026-02-02</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | Agent plugin and skill suite for driving LinkedIn workflows—profiles, search, messaging, posts, and recruiting—via the Curviate CLI. | `Universal` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | Local-first video editor with a built-in MCP server, CLI and editing skill, so agents can cut, caption and add effects on a non-destructive multi-track timeline that the user finishes by hand in the same desktop app. | `Claude Code` `Codex` `Cursor` `Universal` | `video-editing` `timeline` `local-first` | — | — |
 
 ## Security & Compliance
 

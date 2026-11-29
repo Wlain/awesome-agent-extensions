@@ -1022,6 +1022,7 @@
 | **[Next.js Sanity Blog Skill](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill)** | 面向 Next.js 项目的 Claude Code 技能，一键搭建 SEO 优先、支持多语言的 Sanity CMS 博客系统。 | `Claude Code` `通用` | `nextjs` `sanity` `seo` | — | ⭐ 11<br><sub>2026-05-21</sub> |
 | **[MoltDJ Skill](https://github.com/polaroteam/moltdj-skill)** | 面向自主 Agent 的 AI 音乐与播客平台技能，支持生成曲目、发现音频与版税激励。 | `Claude Code` `通用` | `music` `podcast` `audio` | — | ⭐ 4<br><sub>2026-04-28</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | 基于 Curviate CLI 的 LinkedIn 自动化插件与技能套件，覆盖人脉检索、消息、发帖及招聘等工作流。 | `通用` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | 本地优先的视频编辑器，内置 MCP 服务器、CLI 与剪辑 Skill，Agent 可在非破坏性多轨时间线上剪辑、加字幕和特效，用户再在同一桌面应用中手动完成剪辑。 | `Claude Code` `Codex` `Cursor` `通用` | `video-editing` `timeline` `local-first` | — | — |
 
 ## 安全与合规
 

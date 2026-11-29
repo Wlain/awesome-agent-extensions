@@ -169,6 +169,7 @@
 | **[GoMarble Marketing Agent](https://github.com/gomarble-ai/marketing-agent)** | Paid-media marketing plugin combining ad-ops skills and OAuth-secured MCP connectors across Meta, Google, TikTok, GA4, and Shopify. | `Claude Code` `Codex` | `/plugin marketplace add gomarble-ai/marketing-agent` | — | ⭐ 26<br><sub>2026-11-27</sub> |
 | **[Ocean Watch](https://github.com/westng/ocean-watch)** | Ocean Engine marketing, Qianchuan ads, and Xingtu account plugin bundling channel skills, 40+ MCP tools, and a Go CLI. | `Claude Code` `Codex` `DeepSeek Harness` | `marketing` `ocean-engine` `qianchuan` | — | ⭐ 26<br><sub>2026-11-28</sub> |
 | **[Levea Video MCP](https://github.com/brajendrak00068/agentic-ai-video-production)** | Remote MCP server for autonomous AI video editing, turning prompts or long recordings into captioned, reframed, cloud-rendered videos. | `Universal` `Claude Code` | `video` `editing` `captions` | — | ⭐ 10<br><sub>2026-11-27</sub> |
+| **[CutVoke](https://github.com/frankShan001/CutVoke)** | Local-first video editor with a built-in MCP server, CLI and editing skill, so agents can cut, caption and add effects on a non-destructive multi-track timeline that the user finishes by hand in the same desktop app. | `Claude Code` `Codex` `Cursor` `Universal` | `video-editing` `timeline` `local-first` | — | — |
 
 ## Security & Compliance
 
