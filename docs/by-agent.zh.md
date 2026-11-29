@@ -2087,7 +2087,7 @@
 | **[Illos Skills](https://github.com/navedux/illos-skills)** | `Skill` | 为网站与应用集成 Illos.dev 动态 SVG 插画的 Agent 技能，适用于首屏、引导页、空状态与文档配图。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-15</sub> |
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
-| **[Claude Bible (rules-as-files)](https://github.com/tonydzi/claude-bible)** | `Plugin` | 将团队与 AI Agent 的规则按“一条规则一个 Markdown 文件”管理，并在 CLAUDE.md 或 AGENTS.md 中保留索引，附带被否决决策日志。MIT 许可。<br>`/plugin marketplace add tonydzi/claude-bible` | `Claude Code` | — | — |
+| **[Claude Bible (rules-as-files)](https://github.com/tonydzi/claude-bible)** | `Plugin` | 将团队与 AI Agent 的规则按“一条规则一个 Markdown 文件”管理，并在 CLAUDE.md 或 AGENTS.md 中保留索引，附带被否决决策日志。MIT 许可。<br>`/plugin marketplace add tonydzi/claude-bible` | `Claude Code` | 🔴 6/100 | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |

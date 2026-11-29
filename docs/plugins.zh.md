@@ -82,7 +82,7 @@
 | **[cc-best Dev Team](https://github.com/xiaobei930/cc-best)** | 将 Claude Code 打造为 PM→Lead→Dev→QA 完整开发团队的插件，内置 44 个命令、19 个技能、8 个子代理与 30 个 Hooks。 | `Claude Code` | `dev-team` `tdd` `hooks` | — | ⭐ 50<br><sub>2026-06-12</sub> |
 | **[Ratchet](https://github.com/krishansubudhi/ratchet)** | 通过 Stop Hook 强制执行只降不增代码规模预算的 Claude Code 插件，防止编码 Agent 导致仓库膨胀。 | `Claude Code` | `code-quality` `hooks` `budget` | — | ⭐ 5<br><sub>2026-11-26</sub> |
 | **[Bleu](https://github.com/Nirvaan05/Bleu-plugin)** | 编码前架构蓝图插件与技能，将初步项目想法拆解为包含组件、流程与文件级执行清单的完整实现方案。 | `通用` `Claude Code` | `architecture` `planning` `blueprint` | — | ⭐ 4<br><sub>2026-06-25</sub> |
-| **[Claude Bible (rules-as-files)](https://github.com/tonydzi/claude-bible)** | 将团队与 AI Agent 的规则按“一条规则一个 Markdown 文件”管理，并在 CLAUDE.md 或 AGENTS.md 中保留索引，附带被否决决策日志。MIT 许可。 | `Claude Code` | `/plugin marketplace add tonydzi/claude-bible` | — | — |
+| **[Claude Bible (rules-as-files)](https://github.com/tonydzi/claude-bible)** | 将团队与 AI Agent 的规则按“一条规则一个 Markdown 文件”管理，并在 CLAUDE.md 或 AGENTS.md 中保留索引，附带被否决决策日志。MIT 许可。 | `Claude Code` | `/plugin marketplace add tonydzi/claude-bible` | 🔴 6/100 | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | `sdlc` `compliance` `engineering-leadership` | — | — |
 
 ## 前端与设计
