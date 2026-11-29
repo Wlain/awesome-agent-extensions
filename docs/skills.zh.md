@@ -178,6 +178,7 @@
 | **[Emblem AI Agent Wallet](https://github.com/EmblemCompany/Agent-skills)** | 支持 Solana、以太坊、Base、BSC、Polygon、Hedera 与比特币的跨链加密钱包管理与交易技能。 | `Claude Code` `通用` | `crypto` `wallet` `multi-chain` | — | ⭐ 13<br><sub>2026-05-15</sub> |
 | **[Charles Proxy Extract Skill](https://github.com/wannabehero/charles-proxy-extract-skill)** | 提取并分析 Charles Proxy 抓包会话文件中的 HTTP 流量数据，辅助接口排查与调试。 | `Claude Code` `通用` | `charles-proxy` `http` `debugging` | — | ⭐ 9<br><sub>2025-12-28</sub> |
 | **[Bleu](https://github.com/Nirvaan05/Bleu-plugin)** | 编码前架构蓝图插件与技能，将初步项目想法拆解为包含组件、流程与文件级执行清单的完整实现方案。 | `通用` `Claude Code` | `architecture` `planning` `blueprint` | — | ⭐ 4<br><sub>2026-06-25</sub> |
+| **[Claude Bible (rules-as-files)](https://github.com/tonydzi/claude-bible)** | 将团队与 AI Agent 的规则按“一条规则一个 Markdown 文件”管理，并在 CLAUDE.md 或 AGENTS.md 中保留索引，附带被否决决策日志。MIT 许可。 | `Claude Code` | `/plugin marketplace add tonydzi/claude-bible` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | `sdlc` `compliance` `engineering-leadership` | — | — |
 
 ## 前端与设计

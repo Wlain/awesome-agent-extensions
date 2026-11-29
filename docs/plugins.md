@@ -82,6 +82,7 @@
 | **[cc-best Dev Team](https://github.com/xiaobei930/cc-best)** | Turn Claude Code into an autonomous PM-Lead-Dev-QA team with 44 commands, 19 skills, 8 agents, 43 rules, 30 hooks, and an auto-learning pipeline. | `Claude Code` | `dev-team` `tdd` `hooks` | — | ⭐ 50<br><sub>2026-06-12</sub> |
 | **[Ratchet](https://github.com/krishansubudhi/ratchet)** | Claude Code plugin enforcing a downward-only code-size budget via a Stop hook to prevent coding agents from bloating repositories. | `Claude Code` | `code-quality` `hooks` `budget` | — | ⭐ 5<br><sub>2026-11-26</sub> |
 | **[Bleu](https://github.com/Nirvaan05/Bleu-plugin)** | Pre-coding architecture and blueprint skill/plugin that turns rough project ideas into structured, file-level implementation plans before writing code. | `Universal` `Claude Code` | `architecture` `planning` `blueprint` | — | ⭐ 4<br><sub>2026-06-25</sub> |
+| **[Claude Bible (rules-as-files)](https://github.com/tonydzi/claude-bible)** | Keeps rules for people and AI agents as one markdown file per rule with an index line in CLAUDE.md or AGENTS.md, plus a declined-decisions journal. MIT. | `Claude Code` | `/plugin marketplace add tonydzi/claude-bible` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | Claude Code SDLC plugin with specialist agents, commands, compliance workflows, and reusable engineering learnings. | `Claude Code` | `sdlc` `compliance` `engineering-leadership` | — | — |
 
 ## Frontend & Design
