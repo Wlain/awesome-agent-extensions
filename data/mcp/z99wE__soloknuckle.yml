@@ -1,0 +1,11 @@
+name: Soloknuckle
+repo: https://github.com/z99wE/soloknuckle
+category: security
+official: false
+agents: [claude-code, codex, cursor, universal]
+tags: [security, guardrails, testing, hooks, mcp]
+install:
+  claude-code: npx soloknuckle init
+description:
+  en: Local production-hygiene gate with secret scanning, a destructive-command firewall, mutation scoring and flaky-test detection for AI coding agents.
+  zh: 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。
