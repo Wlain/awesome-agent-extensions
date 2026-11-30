@@ -1,0 +1,10 @@
+name: DESIGN:OS Studio
+repo: https://github.com/jangtrinh/design-os-studio
+category: frontend-design
+official: false
+agents: [claude-code, codex, gemini-cli, antigravity, universal]
+includes: [skills, mcp]
+tags: [design, ui-design, fig-files, desktop, local-first, rust]
+description:
+  en: Free, source-available desktop design editor in Rust that opens and saves .fig files on your own disk, runs your own coding agent CLI in an Agents panel on the open file, and ships a local MCP server and agent skills so agents can inspect and edit a design with no window open.
+  zh: 免费、源码可见的 Rust 桌面设计编辑器，可在本地打开并保存 .fig 文件，在 Agents 面板中对当前文件运行你自己的编码 Agent CLI，并提供本地 MCP 服务器和 Agent Skills，让 Agent 无需打开窗口即可查看和编辑设计。
