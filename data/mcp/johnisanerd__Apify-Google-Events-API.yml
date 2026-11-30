@@ -1,0 +1,12 @@
+name: Google Events API
+repo: https://github.com/johnisanerd/Apify-Google-Events-API
+category: data-research
+official: false
+featured: false
+agents: [claude-code, cursor, universal]
+tags: [mcp, events, google-events, search]
+install:
+  claude-code: claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"
+description:
+  en: Hosted MCP and JSON API that searches Google Events for concerts, conferences, festivals, sports, theater, and virtual events, and returns titles, dates, venues, ticket links, and map previews as structured JSON.
+  zh: 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。
