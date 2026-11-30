@@ -18,7 +18,7 @@ Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Suba
 
 ## 快速入口
 
-- [Plugins（复合插件） (373)](docs/plugins.zh.md) · [Skills（技能包） (1042)](docs/skills.zh.md) · [MCP / Connectors (140)](docs/mcp.zh.md) · [Subagents（子代理） (65)](docs/subagents.zh.md) · [扩展管理工具 (135)](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md) · [最佳实践 (51)](docs/guides.zh.md)
+- [Plugins（复合插件） (373)](docs/plugins.zh.md) · [Skills（技能包） (1042)](docs/skills.zh.md) · [MCP / Connectors (141)](docs/mcp.zh.md) · [Subagents（子代理） (65)](docs/subagents.zh.md) · [扩展管理工具 (135)](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md) · [最佳实践 (51)](docs/guides.zh.md)
 
 <details>
 <summary>常见工具插件安装速查</summary>
@@ -67,7 +67,7 @@ Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Suba
 - [数据、研究与知识 (148)](#数据研究与知识) — 联网检索、文档处理、数据分析、学术研究与知识库。
 - [效率与协作 (169)](#效率与协作) — 文档、项目管理、日历、即时通讯与日常办公协作。
 - [内容与营销 (247)](#内容与营销) — 写作、SEO、社媒发布、音视频制作与增长营销。
-- [安全与合规 (45)](#安全与合规) — 漏洞扫描、敏感信息检测、安全护栏与合规审计。
+- [安全与合规 (46)](#安全与合规) — 漏洞扫描、敏感信息检测、安全护栏与合规审计。
 - [插件市场与开发工具 (53)](#插件市场与开发工具) — 插件市场、技能聚合站、跨端安装器与插件开发工具。
 
 ## 官方与精选
@@ -327,7 +327,7 @@ _漏洞扫描、敏感信息检测、安全护栏与合规审计。_
 | **[Safe Anything](https://github.com/erkamyaman/safe-anything)** | `Plugin` | 基于 Rust 的高速安全扫描插件与 MCP，自动检测 XSS、SQL 注入、密钥泄露、依赖漏洞与 Agent 配置风险。 | `Claude Code` `Codex` `Cursor` | — | ⭐ 859<br><sub>2026-11-29</sub> |
 | **[CyberSecurity Operations Skills](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill)** | `Skill` | 22 个网络安全实战技能，涵盖攻防演练、蓝队运营、逆向工程、威胁狩猎与威胁情报分析。 | `Claude Code` `通用` | — | ⭐ 616<br><sub>2026-10-20</sub> |
 
-_当前仅展示前 20 条（共 45 条）。完整列表请浏览 [Plugins](docs/plugins.zh.md) · [Skills](docs/skills.zh.md) · [MCP](docs/mcp.zh.md) · [Subagents](docs/subagents.zh.md) · [工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 46 条）。完整列表请浏览 [Plugins](docs/plugins.zh.md) · [Skills](docs/skills.zh.md) · [MCP](docs/mcp.zh.md) · [Subagents](docs/subagents.zh.md) · [工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 插件市场与开发工具
 

@@ -46,7 +46,7 @@
 | **[Refero Design Research Skill](https://github.com/referodesign/refero_skill)** `官方` | Refero 官方调研优先 UI 设计插件，通过 MCP 接入 15 万+ 真实应用界面与交互流程参考。 | `Claude Code` `Codex` `Cursor` `通用` | `design-research` `ui-flows` `screens` | — | ⭐ 370<br><sub>2026-11-25</sub> |
 | **[Svelte Official MCP](https://github.com/sveltejs/ai-tools)** `官方` | Svelte 官方 MCP 服务器与 AI 开发工具集，助力 Svelte 与 SvelteKit 应用开发。 | `通用` | `svelte` `mcp-server` `frontend` | — | ⭐ 347<br><sub>2026-11-28</sub> |
 | **[SquirrelScan Website QA (360+ Rules)](https://github.com/squirrelscan/skills)** `官方` | SquirrelScan 官方网站质量巡检技能，内置 360+ 条无障碍、性能与技术规范自动审计规则。 | `Claude Code` `Codex` `通用` | `website-qa` `accessibility` `audit` | — | ⭐ 110<br><sub>2026-11-26</sub> |
-| **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。 | `Claude Code` `Codex` `Cursor` `通用` | `/plugin marketplace add kitedotnew/kite-agent-plugins` | — | — |
+| **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。 | `Claude Code` `Codex` `Cursor` `通用` | `/plugin marketplace add kitedotnew/kite-agent-plugins` | 🔴 49/100 | — |
 | **[Playwright MCP (ExecuteAutomation)](https://github.com/executeautomation/mcp-playwright)** | 社区版 Playwright MCP 服务器，支持 AI Agent 驱动浏览器自动化、截图、测试代码生成与接口测试。 | `通用` | `npx -y @executeautomation/playwright-mcp-server` | — | ⭐ 5.7k<br><sub>2025-12-13</sub> |
 | **[Design Extract](https://github.com/Manavarya09/design-extract)** | 一键提取任意网站完整设计系统为 DTCG Token 与多端代码（CSS、SwiftUI 等）的插件与 MCP。 | `Claude Code` `Cursor` `Windsurf` `通用` | `design-system` `tokens` `dtcg` | — | ⭐ 5.2k<br><sub>2026-11-25</sub> |
 | **[iOS Simulator MCP](https://github.com/joshuayoes/ios-simulator-mcp)** | 用于操控 Apple iOS 模拟器的 MCP 服务器，支持 UI 树检查、点击交互、截图与移动端自动化调试。 | `通用` | `npx -y ios-simulator-mcp` | — | ⭐ 2.2k<br><sub>2026-11-10</sub> |
@@ -182,6 +182,7 @@
 | **[Safe Anything](https://github.com/erkamyaman/safe-anything)** | 基于 Rust 的高速安全扫描插件与 MCP，自动检测 XSS、SQL 注入、密钥泄露、依赖漏洞与 Agent 配置风险。 | `Claude Code` `Codex` `Cursor` | `devsecops` `rust` `vulnerability-scanner` | — | ⭐ 859<br><sub>2026-11-29</sub> |
 | **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** | AI 驱动的代码安全注解与 MCP 工具链，用于在代码库中持续进行威胁建模与安全边界校验。 | `通用` `Claude Code` | `security` `threat-modeling` `annotations` | — | ⭐ 22<br><sub>2026-11-29</sub> |
 | **[ChainAware Behavioral Prediction](https://github.com/ChainAware/behavioral-prediction-mcp)** | 用于 Web3 钱包行为预测、欺诈检测与跑路风险评估的 MCP 与技能工具。 | `Claude Code` `通用` | `web3` `fraud-detection` `wallet` | — | ⭐ 10<br><sub>2026-11-11</sub> |
+| **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。 | `Claude Code` `Codex` `Cursor` `通用` | `npx soloknuckle init` | — | — |
 
 ## 插件市场与开发工具
 
