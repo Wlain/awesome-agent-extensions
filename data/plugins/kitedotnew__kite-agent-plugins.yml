@@ -1,0 +1,13 @@
+name: Kite
+repo: https://github.com/kitedotnew/kite-agent-plugins
+category: frontend-design
+official: true
+agents: [claude-code, codex, cursor, universal]
+includes: [skills, mcp]
+tags: [design, figma-alternative, canvas, ui-design, hosted-mcp]
+install:
+  claude-code: /plugin marketplace add kitedotnew/kite-agent-plugins
+  codex: codex plugin marketplace add kitedotnew/kite-agent-plugins
+description:
+  en: Official Kite plugin (hosted MCP server plus a design skill) that lets agents draw real, editable layers (frames, text, components, auto layout) on a Kite design canvas the team edits live, then copy frames as HTML, React or Tailwind.
+  zh: Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。
