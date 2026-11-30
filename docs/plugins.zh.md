@@ -12,7 +12,7 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `官方` | Google 官方开源的规范驱动开发插件，支持借助编码 Agent 进行软件架构设计与结构化评审。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | — | ⭐ 24.1k<br><sub>2026-11-30</sub> |
+| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `官方` | Google 官方开源的规范驱动开发插件，支持借助编码 Agent 进行软件架构设计与结构化评审。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | 🔴 0/100 | ⭐ 24.1k<br><sub>2026-11-30</sub> |
 | **[Stripe AI](https://github.com/stripe/ai)** `官方` | Stripe 官方 AI 开发套件，集成 Agent 工具包、MCP 服务、多端插件与技能，助力构建支付与商业化工作流。 | `通用` | `stripe` `payments` `mcp` | — | ⭐ 2.1k<br><sub>2026-11-25</sub> |
 | **[Han (Test Double)](https://github.com/testdouble/han)** `官方` | Test Double 出品的独立产品工程师与小团队专属插件，覆盖代码审查、问题排查与文档维护。 | `Claude Code` | `code-review` `documentation` `investigation` | — | ⭐ 362<br><sub>2026-11-12</sub> |
 | **[Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit)** `官方` | Sanity 官方 Agent 工具包，集成技能、规则、命令与 MCP 支持以助力 Sanity CMS 开发。 | `通用` | `sanity` `cms` `mcp-server` | — | ⭐ 203<br><sub>2026-11-29</sub> |

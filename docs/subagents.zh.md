@@ -12,7 +12,7 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `官方` | Google 官方开源的规范驱动开发插件，支持借助编码 Agent 进行软件架构设计与结构化评审。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | — | ⭐ 24.1k<br><sub>2026-11-30</sub> |
+| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `官方` | Google 官方开源的规范驱动开发插件，支持借助编码 Agent 进行软件架构设计与结构化评审。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | 🔴 0/100 | ⭐ 24.1k<br><sub>2026-11-30</sub> |
 | **[Han (Test Double)](https://github.com/testdouble/han)** `官方` | Test Double 出品的独立产品工程师与小团队专属插件，覆盖代码审查、问题排查与文档维护。 | `Claude Code` | `code-review` `documentation` `investigation` | — | ⭐ 362<br><sub>2026-11-12</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。 | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | `/plugin marketplace add wshobson/agents` | — | ⭐ 43.1k<br><sub>2026-11-30</sub> |
 | **[Awesome Claude Code Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)** | 收录 100+ 专业子代理定义的精选合集，覆盖架构评审、安全审计、各语言专家与运维角色。 | `Claude Code` | `collection` `roles` `architecture` | 🔴 0/100 | ⭐ 26.9k<br><sub>2026-11-02</sub> |

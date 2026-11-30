@@ -13,7 +13,7 @@
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
 | **[OpenAI Skills Catalog](https://github.com/openai/skills)** `官方` | OpenAI 官方维护的 Agent Skills 目录，为 Codex 及遵循开放标准的 Agent 提供精选可复用技能。 | `Codex` `通用` | `official` `openai` `codex` | — | ⭐ 29.2k<br><sub>2026-10-28</sub> |
-| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `官方` | Google 官方开源的规范驱动开发插件，支持借助编码 Agent 进行软件架构设计与结构化评审。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | — | ⭐ 24.1k<br><sub>2026-11-30</sub> |
+| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `官方` | Google 官方开源的规范驱动开发插件，支持借助编码 Agent 进行软件架构设计与结构化评审。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | 🔴 0/100 | ⭐ 24.1k<br><sub>2026-11-30</sub> |
 | **[MiniMax Agent Skills](https://github.com/MiniMax-AI/skills)** `官方` | MiniMax 官方维护的 AI Agent 技能与多端插件集合，适用于主流编码与效率工作流。 | `Claude Code` `Codex` `Cursor` `OpenCode` | `official` `minimax` `agent-skills` | — | ⭐ 13.9k<br><sub>2026-11-10</sub> |
 | **[Android Agent Skills](https://github.com/android/skills)** `官方` | Android 官方维护的 Agent 技能集合，覆盖 Jetpack Compose、构建系统、测试、性能优化、安全及多端适配。 | `通用` `Claude Code` `Codex` | `official` `android` `jetpack-compose` | — | ⭐ 10.8k<br><sub>2026-11-23</sub> |
 | **[HumanLayer Skills](https://github.com/humanlayer/skills)** `官方` | HumanLayer 官方开源的 Agent 技能与插件集，覆盖代码库调研、方案规划与工程实现工作流。 | `Claude Code` `通用` | `official` `humanlayer` `workflows` | — | ⭐ 6.0k<br><sub>2026-11-01</sub> |

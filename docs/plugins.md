@@ -12,7 +12,7 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `Official` | Official Google open-source plugin for spec-driven software design and structured code review with coding agents. | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | — | ⭐ 24.1k<br><sub>2026-11-30</sub> |
+| **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `Official` | Official Google open-source plugin for spec-driven software design and structured code review with coding agents. | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+3` | `spec-driven-development` `software-design` `code-review` | 🔴 0/100 | ⭐ 24.1k<br><sub>2026-11-30</sub> |
 | **[Stripe AI](https://github.com/stripe/ai)** `Official` | Official Stripe AI suite bundling agent toolkits, MCP integrations, CLI extensions, and skills for building AI-powered payment workflows. | `Universal` | `stripe` `payments` `mcp` | — | ⭐ 2.1k<br><sub>2026-11-25</sub> |
 | **[Han (Test Double)](https://github.com/testdouble/han)** `Official` | AI skills and agents by Test Double tailored for solo product engineers and small teams covering code review, docs, and investigation. | `Claude Code` | `code-review` `documentation` `investigation` | — | ⭐ 362<br><sub>2026-11-12</sub> |
 | **[Sanity Agent Toolkit](https://github.com/sanity-io/agent-toolkit)** `Official` | Official Sanity toolkit bundling agent skills, rules, commands, and MCP integration for building with Sanity CMS. | `Universal` | `sanity` `cms` `mcp-server` | — | ⭐ 203<br><sub>2026-11-29</sub> |
