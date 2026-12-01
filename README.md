@@ -14,11 +14,11 @@
 
 Claude Code plugins are installable extension bundles that can combine Skills, slash commands, subagents, hooks, MCP servers, and complete workflows. They are useful when you want to reuse and distribute a repeatable agent workflow.
 
-Browse [all plugins (374)](docs/plugins.md), install one with `/plugin install <owner>/<repo>`, or add a marketplace with `/plugin marketplace add <owner>/<repo>`.
+Browse [all plugins (375)](docs/plugins.md), install one with `/plugin install <owner>/<repo>`, or add a marketplace with `/plugin marketplace add <owner>/<repo>`.
 
 ## Quick Views
 
-- [Plugins (374)](docs/plugins.md) · [Skills (1043)](docs/skills.md) · [MCP & Connectors (142)](docs/mcp.md) · [Subagents (65)](docs/subagents.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
+- [Plugins (375)](docs/plugins.md) · [Skills (1044)](docs/skills.md) · [MCP & Connectors (142)](docs/mcp.md) · [Subagents (66)](docs/subagents.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
 
 <details>
 <summary>Quick Install Cheatsheet</summary>
@@ -64,7 +64,7 @@ Every scannable **Skill, Plugin, MCP server, and Subagent** across these support
 - [Frontend & Design (165)](#frontend-design) — UI engineering, design systems, browser automation, visual testing, and Figma integrations.
 - [Cloud, DevOps & Infrastructure (49)](#cloud-devops-infrastructure) — Deployment, containers, observability, databases, and cloud platform integrations.
 - [Agent Orchestration & Workflows (171)](#agent-orchestration-workflows) — Multi-agent coordination, planning pipelines, memory layers, and workflow automation.
-- [Data, Research & Knowledge (148)](#data-research-knowledge) — Web search, document processing, data analysis, academic research, and knowledge bases.
+- [Data, Research & Knowledge (149)](#data-research-knowledge) — Web search, document processing, data analysis, academic research, and knowledge bases.
 - [Productivity & Collaboration (169)](#productivity-collaboration) — Docs, issue trackers, calendars, messaging platforms, and daily office workflows.
 - [Content & Marketing (247)](#content-marketing) — Writing, SEO, social media publishing, video/audio production, and growth workflows.
 - [Security & Compliance (46)](#security-compliance) — Vulnerability scanning, secret detection, guardrails, and compliance checks.
@@ -240,7 +240,7 @@ _Web search, document processing, data analysis, academic research, and knowledg
 | **[Live Tennis API MCP](https://github.com/livetennisapi/livetennisapi-mcp)** `Official` | `MCP` | Official MCP server for Live Tennis API providing AI agents with live scores, ATP/WTA rankings, and match statistics. | `Universal` | — | ⭐ 125<br><sub>2026-11-29</sub> |
 | **[PostHog Official AI Plugin](https://github.com/PostHog/ai-plugin)** `Official` | `Plugin` | Official PostHog plugin for Claude Code, Cursor, Gemini CLI, and Codex integrating product analytics, feature flags, and experiments. | `Claude Code` `Cursor` `Gemini CLI` `Codex` | — | ⭐ 103<br><sub>2026-11-27</sub> |
 
-_Showing top 20 of 148 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 149 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Productivity & Collaboration
 

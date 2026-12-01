@@ -283,6 +283,7 @@
 | **[Claude Bedrock (Obsidian Vault)](https://github.com/iurykrieger/claude-bedrock)** | 面向 Obsidian 仓库的第二大脑自动化插件，支持实体管理、资料摄入、笔记压缩与同步。 | `Claude Code` | `obsidian` `second-brain` `entity-management` | — | ⭐ 112<br><sub>2026-05-05</sub> |
 | **[Mycelium AI Brain](https://github.com/mycelium-hq/ai-brain-starter)** | 面向 Claude Code 的个人知识操作系统插件，整合长期记忆、日志复盘、知识图谱与模式识别。 | `Claude Code` | `memory` `obsidian` `journaling` | — | ⭐ 61<br><sub>2026-11-30</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code 插件与技能，可将扫描件、表格、多栏排版及中日韩文档等复杂 PDF 高保真转换为 Markdown。 | `Claude Code` `通用` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
 
 ## 效率与协作
 

@@ -855,7 +855,7 @@ Best practices: [Best Practices for AI Agents (Universal) (4)](guides.md#best-pr
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | Pre-implementation spec and PRD reviewer skill that attacks unwritten assumptions, missing states, and policy gaps before engineering begins. | `Universal` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | Maintain persistent project memory with a linked wiki, recorded findings, and structured agent handoffs. | `Claude Code` `Universal` | — | — |
 
-## Claude Code (1236)
+## Claude Code (1237)
 
 Install hint: `/plugin install <owner>/<repo>`
 
@@ -2096,6 +2096,7 @@ Best practices: [Best Practices for Claude Code (5)](guides.md#best-practices-fo
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | Local MCP server that inspects static Open Graph and Twitter Card metadata on public web pages and reports missing or conflicting tags.<br>`npx -y myog-checker` | `Universal` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | Local production-hygiene gate with secret scanning, a destructive-command firewall, mutation scoring and flaky-test detection for AI coding agents.<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `Universal` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | Skills and MCP reference for Bitcoin Lightning channel factories, SuperScalar protocol architecture, and Layer 2 scaling reviews. | `Claude Code` `Universal` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | `Plugin` | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | Pre-implementation spec and PRD reviewer skill that attacks unwritten assumptions, missing states, and policy gaps before engineering begins. | `Universal` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | Maintain persistent project memory with a linked wiki, recorded findings, and structured agent handoffs. | `Claude Code` `Universal` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | Claude Code SDLC plugin with specialist agents, commands, compliance workflows, and reusable engineering learnings. | `Claude Code` | — | — |

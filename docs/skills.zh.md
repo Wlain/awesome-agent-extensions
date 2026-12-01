@@ -641,6 +641,7 @@
 | **[Octav API Skill](https://github.com/Octav-Labs/octav-api-skill)** | 调用 Octav API 查询 20+ 公链的钱包余额、交易历史、DeFi 仓位与代币分析数据。 | `Claude Code` `通用` | `defi` `crypto` `portfolio` | — | ⭐ 4<br><sub>2026-11-17</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code 插件与技能，可将扫描件、表格、多栏排版及中日韩文档等复杂 PDF 高保真转换为 Markdown。 | `Claude Code` `通用` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
 | **[Polaris DataInsight Doc Extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract)** | 通过 Polaris AI DataInsight API 从 DOCX、PPTX、XLSX、HWP、HWPX 等办公文档中提取结构化数据。 | `Claude Code` `通用` | `documents` `docx` `pptx` | — | ⭐ 3<br><sub>2026-02-27</sub> |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
 
 ## 效率与协作
 

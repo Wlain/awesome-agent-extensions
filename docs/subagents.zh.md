@@ -82,6 +82,7 @@
 | **[Claude Patent Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator)** | 集成 MCP 服务器、混合 RAG 检索与自主代理的美国专利撰写与检索 Claude Code 插件系统。 | `Claude Code` | `patents` `uspto` `rag` | — | ⭐ 219<br><sub>2026-11-26</sub> |
 | **[OpenInvest Committee Engine](https://github.com/longsizhuo/openInvest)** | 研究级多智能体投研委员会插件，提供隔离分析师角色、可审计结论与防未来函数回测。 | `Claude Code` | `investing` `backtesting` `multi-agent` | — | ⭐ 144<br><sub>2026-11-27</sub> |
 | **[Crypto Claude Intelligence Desk](https://github.com/hugoguerrap/crypto-claude-desk)** | 基于原生 Agent Teams 协同 6 个专家子代理与 66 个 MCP 工具的加密货币情报研究台插件。 | `Claude Code` | `crypto` `agent-teams` `market-intelligence` | — | ⭐ 123<br><sub>2026-08-23</sub> |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
 
 ## 效率与协作
 

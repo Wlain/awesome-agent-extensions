@@ -82,6 +82,7 @@
 | **[Claude Patent Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator)** | USPTO patent drafting and prior-art research system combining an MCP server, RAG search, autonomous agents, and Claude Code skills. | `Claude Code` | `patents` `uspto` `rag` | — | ⭐ 219<br><sub>2026-11-26</sub> |
 | **[OpenInvest Committee Engine](https://github.com/longsizhuo/openInvest)** | Research-grade investment committee plugin with isolated analyst agents, auditable verdicts, and lookahead-protected backtesting. | `Claude Code` | `investing` `backtesting` `multi-agent` | — | ⭐ 144<br><sub>2026-11-27</sub> |
 | **[Crypto Claude Intelligence Desk](https://github.com/hugoguerrap/crypto-claude-desk)** | Multi-agent crypto market intelligence plugin coordinating 6 specialist agents and 66 MCP tools via native Claude Agent Teams. | `Claude Code` | `crypto` `agent-teams` `market-intelligence` | — | ⭐ 123<br><sub>2026-08-23</sub> |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
 
 ## Productivity & Collaboration
 

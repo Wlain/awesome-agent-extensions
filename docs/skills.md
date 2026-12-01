@@ -641,6 +641,7 @@
 | **[Octav API Skill](https://github.com/Octav-Labs/octav-api-skill)** | Query Octav crypto portfolio APIs for wallet balances, transaction history, DeFi positions, and token analytics across 20+ chains. | `Claude Code` `Universal` | `defi` `crypto` `portfolio` | — | ⭐ 4<br><sub>2026-11-17</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code plugin and skill for converting complex PDFs—including scans, tables, multi-column layouts, and CJK text—into clean Markdown. | `Claude Code` `Universal` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
 | **[Polaris DataInsight Doc Extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract)** | Extract structured data from Office documents (DOCX, PPTX, XLSX, HWP, HWPX) using the Polaris AI DataInsight Doc Extract API. | `Claude Code` `Universal` | `documents` `docx` `pptx` | — | ⭐ 3<br><sub>2026-02-27</sub> |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
 
 ## Productivity & Collaboration
 

@@ -283,6 +283,7 @@
 | **[Claude Bedrock (Obsidian Vault)](https://github.com/iurykrieger/claude-bedrock)** | Second-brain automation plugin for Obsidian vaults handling entity management, source ingestion, compression, and vault sync. | `Claude Code` | `obsidian` `second-brain` `entity-management` | — | ⭐ 112<br><sub>2026-05-05</sub> |
 | **[Mycelium AI Brain](https://github.com/mycelium-hq/ai-brain-starter)** | Personal operating system plugin for Claude Code combining memory, journaling, accountability, knowledge graphs, and pattern recognition. | `Claude Code` | `memory` `obsidian` `journaling` | — | ⭐ 61<br><sub>2026-11-30</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code plugin and skill for converting complex PDFs—including scans, tables, multi-column layouts, and CJK text—into clean Markdown. | `Claude Code` `Universal` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
 
 ## Productivity & Collaboration
 
