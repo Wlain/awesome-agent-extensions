@@ -1,0 +1,13 @@
+name: Ironheights
+repo: https://github.com/Frank-Masciopinto/ironheights
+category: security
+official: false
+agents: [universal, claude-code, codex, cursor]
+includes: [skills, mcp]
+tags: [security-scanner, prompt-injection, supply-chain, skills, mcp]
+install:
+  claude-code: /plugin marketplace add Frank-Masciopinto/ironheights
+  npx: npx ironheights scan ./path/to/skill
+description:
+  en: Early-stage, mostly rule-based local scanner that checks agent skills and MCP tool descriptions for prompt injection, credential reads, remote-exec installs and persistence before install, with lockfile pinning and drift checks. Apache-2.0.
+  zh: 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。
