@@ -1,0 +1,11 @@
+name: Revenue Scout MCP
+repo: https://github.com/akii-technologies/revenue-scout-plugins
+category: content-marketing
+official: true
+agents: [claude-code, codex]
+tags: [mcp, sales, lead-discovery]
+install:
+  codex: codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY
+description:
+  en: Hosted MCP connector for reviewing saved sales leads and their original public posts. Requires a Revenue Scout account and a scoped MCP key.
+  zh: 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。
