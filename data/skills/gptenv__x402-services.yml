@@ -1,0 +1,11 @@
+name: gptenv x402 checks
+repo: https://github.com/gptenv/x402-services
+category: data-research
+official: false
+agents: [universal]
+tags: [data-quality, reconciliation, x402, mcp]
+install:
+  skills-cli: npx skills add gptenv/x402-services --skill gptenv-x402-checks
+description:
+  en: Find deterministic data checks, inspect worked examples, and preview exact x402 prices before authorizing custom results.
+  zh: 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。
