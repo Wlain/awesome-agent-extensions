@@ -641,7 +641,7 @@
 | **[Octav API Skill](https://github.com/Octav-Labs/octav-api-skill)** | 调用 Octav API 查询 20+ 公链的钱包余额、交易历史、DeFi 仓位与代币分析数据。 | `Claude Code` `通用` | `defi` `crypto` `portfolio` | — | ⭐ 4<br><sub>2026-11-17</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code 插件与技能，可将扫描件、表格、多栏排版及中日韩文档等复杂 PDF 高保真转换为 Markdown。 | `Claude Code` `通用` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
 | **[Polaris DataInsight Doc Extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract)** | 通过 Polaris AI DataInsight API 从 DOCX、PPTX、XLSX、HWP、HWPX 等办公文档中提取结构化数据。 | `Claude Code` `通用` | `documents` `docx` `pptx` | — | ⭐ 3<br><sub>2026-02-27</sub> |
-| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | 🔴 0/100 | — |
 
 ## 效率与协作
 
@@ -1065,6 +1065,7 @@
 | **[Varlock Claude Skill](https://github.com/wrsmith108/varlock-claude-skill)** | 安全的环境变量管理技能，防止密钥泄露到 Claude 会话、终端日志或 Git 提交记录中。 | `Claude Code` `通用` | `secrets` `env` `security` | — | ⭐ 33<br><sub>2026-03-04</sub> |
 | **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** | AI 驱动的代码安全注解与 MCP 工具链，用于在代码库中持续进行威胁建模与安全边界校验。 | `通用` `Claude Code` | `security` `threat-modeling` `annotations` | — | ⭐ 22<br><sub>2026-11-30</sub> |
 | **[AgentWard Sanitize](https://github.com/agentward-ai/agentward)** | 零依赖本地隐私脱敏技能，自动检测并擦除文本中的 15 类个人敏感信息与 API 密钥。 | `Claude Code` `通用` | `pii` `redaction` `privacy` | — | ⭐ 19<br><sub>2026-07-08</sub> |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。 | `通用` `Claude Code` `Codex` `Cursor` | `/plugin marketplace add Frank-Masciopinto/ironheights` | — | — |
 
 ## 插件市场与开发工具
 

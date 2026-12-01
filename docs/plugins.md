@@ -283,7 +283,7 @@
 | **[Claude Bedrock (Obsidian Vault)](https://github.com/iurykrieger/claude-bedrock)** | Second-brain automation plugin for Obsidian vaults handling entity management, source ingestion, compression, and vault sync. | `Claude Code` | `obsidian` `second-brain` `entity-management` | — | ⭐ 112<br><sub>2026-05-05</sub> |
 | **[Mycelium AI Brain](https://github.com/mycelium-hq/ai-brain-starter)** | Personal operating system plugin for Claude Code combining memory, journaling, accountability, knowledge graphs, and pattern recognition. | `Claude Code` | `memory` `obsidian` `journaling` | — | ⭐ 61<br><sub>2026-11-30</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code plugin and skill for converting complex PDFs—including scans, tables, multi-column layouts, and CJK text—into clean Markdown. | `Claude Code` `Universal` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
-| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | 🔴 0/100 | — |
 
 ## Productivity & Collaboration
 
@@ -411,6 +411,7 @@
 | **[Vigilo Web3 Security](https://github.com/BitterSecurity/Vigilo)** | Offensive Web3 smart contract auditing plugin designed for bug bounties, audit contests, and exploit-chain analysis. | `Claude Code` `OpenCode` | `web3` `smart-contracts` `bug-bounty` | — | ⭐ 76<br><sub>2026-10-26</sub> |
 | **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** | AI-maintained security annotations and MCP tooling for continuous threat modeling and security boundary enforcement in codebases. | `Universal` `Claude Code` | `security` `threat-modeling` `annotations` | — | ⭐ 22<br><sub>2026-11-30</sub> |
 | **[CC Safe Setup](https://github.com/yurukusa/cc-safe-setup)** | Pre-configured Claude Code safety hooks that intercept and block destructive shell and filesystem operations at the tool boundary. | `Claude Code` | `hooks` `guardrails` `safety` | — | ⭐ 12<br><sub>2026-09-25</sub> |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | Early-stage, mostly rule-based local scanner that checks agent skills and MCP tool descriptions for prompt injection, credential reads, remote-exec installs and persistence before install, with lockfile pinning and drift checks. Apache-2.0. | `Universal` `Claude Code` `Codex` `Cursor` | `/plugin marketplace add Frank-Masciopinto/ironheights` | — | — |
 
 ## Marketplaces, Specs & Tooling
 

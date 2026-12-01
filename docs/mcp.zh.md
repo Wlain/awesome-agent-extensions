@@ -131,6 +131,7 @@
 | **[Crypto Claude Intelligence Desk](https://github.com/hugoguerrap/crypto-claude-desk)** | 基于原生 Agent Teams 协同 6 个专家子代理与 66 个 MCP 工具的加密货币情报研究台插件。 | `Claude Code` | `crypto` `agent-teams` `market-intelligence` | — | ⭐ 123<br><sub>2026-08-23</sub> |
 | **[Mycelium AI Brain](https://github.com/mycelium-hq/ai-brain-starter)** | 面向 Claude Code 的个人知识操作系统插件，整合长期记忆、日志复盘、知识图谱与模式识别。 | `Claude Code` | `memory` `obsidian` `journaling` | — | ⭐ 61<br><sub>2026-11-30</sub> |
 | **[Arcmira Transcript Search](https://github.com/arcmira/mcp)** | 通过 MCP 与技能检索 YouTube 与播客字幕中的原话引用、品牌提及与赞助信息。 | `Claude Code` `通用` | `youtube` `podcasts` `transcripts` | — | ⭐ 33<br><sub>2026-11-25</sub> |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。 | `Claude Code` `Cursor` `通用` | `claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | — | — |
 
 ## 效率与协作
 
@@ -184,6 +185,7 @@
 | **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** | AI 驱动的代码安全注解与 MCP 工具链，用于在代码库中持续进行威胁建模与安全边界校验。 | `通用` `Claude Code` | `security` `threat-modeling` `annotations` | — | ⭐ 22<br><sub>2026-11-30</sub> |
 | **[ChainAware Behavioral Prediction](https://github.com/ChainAware/behavioral-prediction-mcp)** | 用于 Web3 钱包行为预测、欺诈检测与跑路风险评估的 MCP 与技能工具。 | `Claude Code` `通用` | `web3` `fraud-detection` `wallet` | — | ⭐ 10<br><sub>2026-11-11</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。 | `Claude Code` `Codex` `Cursor` `通用` | `npx soloknuckle init` | — | ⭐ 0<br><sub>2026-11-30</sub> |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。 | `通用` `Claude Code` `Codex` `Cursor` | `/plugin marketplace add Frank-Masciopinto/ironheights` | — | — |
 
 ## 插件市场与开发工具
 

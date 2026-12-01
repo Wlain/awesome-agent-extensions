@@ -131,6 +131,7 @@
 | **[Crypto Claude Intelligence Desk](https://github.com/hugoguerrap/crypto-claude-desk)** | Multi-agent crypto market intelligence plugin coordinating 6 specialist agents and 66 MCP tools via native Claude Agent Teams. | `Claude Code` | `crypto` `agent-teams` `market-intelligence` | — | ⭐ 123<br><sub>2026-08-23</sub> |
 | **[Mycelium AI Brain](https://github.com/mycelium-hq/ai-brain-starter)** | Personal operating system plugin for Claude Code combining memory, journaling, accountability, knowledge graphs, and pattern recognition. | `Claude Code` | `memory` `obsidian` `journaling` | — | ⭐ 61<br><sub>2026-11-30</sub> |
 | **[Arcmira Transcript Search](https://github.com/arcmira/mcp)** | Search YouTube and podcast transcripts for exact quotes, brand mentions, and sponsor reads via MCP and skills. | `Claude Code` `Universal` | `youtube` `podcasts` `transcripts` | — | ⭐ 33<br><sub>2026-11-25</sub> |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | Hosted MCP and JSON API that searches Google Events for concerts, conferences, festivals, sports, theater, and virtual events, and returns titles, dates, venues, ticket links, and map previews as structured JSON. | `Claude Code` `Cursor` `Universal` | `claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | — | — |
 
 ## Productivity & Collaboration
 
@@ -184,6 +185,7 @@
 | **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** | AI-maintained security annotations and MCP tooling for continuous threat modeling and security boundary enforcement in codebases. | `Universal` `Claude Code` | `security` `threat-modeling` `annotations` | — | ⭐ 22<br><sub>2026-11-30</sub> |
 | **[ChainAware Behavioral Prediction](https://github.com/ChainAware/behavioral-prediction-mcp)** | MCP and skill for Web3 wallet behavior prediction, fraud detection, and rug-pull risk analysis. | `Claude Code` `Universal` | `web3` `fraud-detection` `wallet` | — | ⭐ 10<br><sub>2026-11-11</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | Local production-hygiene gate with secret scanning, a destructive-command firewall, mutation scoring and flaky-test detection for AI coding agents. | `Claude Code` `Codex` `Cursor` `Universal` | `npx soloknuckle init` | — | ⭐ 0<br><sub>2026-11-30</sub> |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | Early-stage, mostly rule-based local scanner that checks agent skills and MCP tool descriptions for prompt injection, credential reads, remote-exec installs and persistence before install, with lockfile pinning and drift checks. Apache-2.0. | `Universal` `Claude Code` `Codex` `Cursor` | `/plugin marketplace add Frank-Masciopinto/ironheights` | — | — |
 
 ## Marketplaces, Specs & Tooling
 

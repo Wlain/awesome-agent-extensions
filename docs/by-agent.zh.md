@@ -6,7 +6,7 @@
 
 > 🛡️ 安全分由官方 GitHub Actions 使用 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 自动扫描生成（满分 100，越高越安全：🟢 80–100 · 🟡 50–79 · 🔴 0–49），不可手动提交。
 
-## 通用 (842)
+## 通用 (844)
 
 最佳实践：[通用 AI Agent 最佳实践 (4)](guides.zh.md#通用-ai-agent-最佳实践)
 
@@ -854,8 +854,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Claude Code (1237)
+## Claude Code (1239)
 
 安装参考：`/plugin install <owner>/<repo>`
 
@@ -2096,12 +2098,14 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
-| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | `Plugin` | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | — | — |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | `Plugin` | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | 🔴 0/100 | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Codex (1016)
+## Codex (1018)
 
 安装参考：`npx skills add <owner>/<repo>`
 
@@ -3125,8 +3129,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Cursor (918)
+## Cursor (920)
 
 最佳实践：[Cursor 最佳实践 (4)](guides.zh.md#cursor-最佳实践)
 
@@ -4050,8 +4056,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Gemini CLI (888)
+## Gemini CLI (890)
 
 最佳实践：[Gemini CLI 最佳实践 (3)](guides.zh.md#gemini-cli-最佳实践)
 
@@ -4945,8 +4953,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## OpenCode (881)
+## OpenCode (883)
 
 最佳实践：[OpenCode 最佳实践 (3)](guides.zh.md#opencode-最佳实践)
 
@@ -5833,8 +5843,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Antigravity (864)
+## Antigravity (866)
 
 最佳实践：[Antigravity 最佳实践 (4)](guides.zh.md#antigravity-最佳实践)
 
@@ -6704,8 +6716,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## GitHub Copilot (868)
+## GitHub Copilot (870)
 
 最佳实践：[GitHub Copilot 最佳实践 (4)](guides.zh.md#github-copilot-最佳实践)
 
@@ -7579,8 +7593,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Windsurf (848)
+## Windsurf (850)
 
 最佳实践：[Windsurf 最佳实践 (4)](guides.zh.md#windsurf-最佳实践)
 
@@ -8434,8 +8450,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## DeepSeek Harness (857)
+## DeepSeek Harness (859)
 
 最佳实践：[DeepSeek Harness 最佳实践 (3)](guides.zh.md#deepseek-harness-最佳实践)
 
@@ -9298,8 +9316,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Kiro (842)
+## Kiro (844)
 
 最佳实践：[Kiro 最佳实践 (5)](guides.zh.md#kiro-最佳实践)
 
@@ -10147,8 +10167,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Cline (842)
+## Cline (844)
 
 最佳实践：[Cline 最佳实践 (4)](guides.zh.md#cline-最佳实践)
 
@@ -10996,8 +11018,10 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Pi (842)
+## Pi (844)
 
 最佳实践：[Pi 最佳实践 (4)](guides.zh.md#pi-最佳实践)
 
@@ -11845,4 +11869,6 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 

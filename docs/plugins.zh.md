@@ -283,7 +283,7 @@
 | **[Claude Bedrock (Obsidian Vault)](https://github.com/iurykrieger/claude-bedrock)** | 面向 Obsidian 仓库的第二大脑自动化插件，支持实体管理、资料摄入、笔记压缩与同步。 | `Claude Code` | `obsidian` `second-brain` `entity-management` | — | ⭐ 112<br><sub>2026-05-05</sub> |
 | **[Mycelium AI Brain](https://github.com/mycelium-hq/ai-brain-starter)** | 面向 Claude Code 的个人知识操作系统插件，整合长期记忆、日志复盘、知识图谱与模式识别。 | `Claude Code` | `memory` `obsidian` `journaling` | — | ⭐ 61<br><sub>2026-11-30</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code 插件与技能，可将扫描件、表格、多栏排版及中日韩文档等复杂 PDF 高保真转换为 Markdown。 | `Claude Code` `通用` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
-| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | 🔴 0/100 | — |
 
 ## 效率与协作
 
@@ -411,6 +411,7 @@
 | **[Vigilo Web3 Security](https://github.com/BitterSecurity/Vigilo)** | 面向 Web3 智能合约漏洞赏金与审计竞赛的攻防型安全分析插件。 | `Claude Code` `OpenCode` | `web3` `smart-contracts` `bug-bounty` | — | ⭐ 76<br><sub>2026-10-26</sub> |
 | **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** | AI 驱动的代码安全注解与 MCP 工具链，用于在代码库中持续进行威胁建模与安全边界校验。 | `通用` `Claude Code` | `security` `threat-modeling` `annotations` | — | ⭐ 22<br><sub>2026-11-30</sub> |
 | **[CC Safe Setup](https://github.com/yurukusa/cc-safe-setup)** | 开箱即用的 Claude Code 安全 Hook 套件，在工具调用边界拦截高危 Shell 与文件破坏性操作。 | `Claude Code` | `hooks` `guardrails` `safety` | — | ⭐ 12<br><sub>2026-09-25</sub> |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。 | `通用` `Claude Code` `Codex` `Cursor` | `/plugin marketplace add Frank-Masciopinto/ironheights` | — | — |
 
 ## 插件市场与开发工具
 

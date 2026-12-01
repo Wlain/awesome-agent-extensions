@@ -641,7 +641,7 @@
 | **[Octav API Skill](https://github.com/Octav-Labs/octav-api-skill)** | Query Octav crypto portfolio APIs for wallet balances, transaction history, DeFi positions, and token analytics across 20+ chains. | `Claude Code` `Universal` | `defi` `crypto` `portfolio` | — | ⭐ 4<br><sub>2026-11-17</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code plugin and skill for converting complex PDFs—including scans, tables, multi-column layouts, and CJK text—into clean Markdown. | `Claude Code` `Universal` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
 | **[Polaris DataInsight Doc Extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract)** | Extract structured data from Office documents (DOCX, PPTX, XLSX, HWP, HWPX) using the Polaris AI DataInsight Doc Extract API. | `Claude Code` `Universal` | `documents` `docx` `pptx` | — | ⭐ 3<br><sub>2026-02-27</sub> |
-| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | — | — |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | 🔴 0/100 | — |
 
 ## Productivity & Collaboration
 
@@ -1065,6 +1065,7 @@
 | **[Varlock Claude Skill](https://github.com/wrsmith108/varlock-claude-skill)** | Secure environment variable management ensuring secrets never leak into Claude sessions, terminals, logs, or git commits. | `Claude Code` `Universal` | `secrets` `env` `security` | — | ⭐ 33<br><sub>2026-03-04</sub> |
 | **[GuardLink](https://github.com/Bugb-Technologies/guardlink)** | AI-maintained security annotations and MCP tooling for continuous threat modeling and security boundary enforcement in codebases. | `Universal` `Claude Code` | `security` `threat-modeling` `annotations` | — | ⭐ 22<br><sub>2026-11-30</sub> |
 | **[AgentWard Sanitize](https://github.com/agentward-ai/agentward)** | Zero-dependency local skill to detect and redact 15 categories of PII and secrets from text files. | `Claude Code` `Universal` | `pii` `redaction` `privacy` | — | ⭐ 19<br><sub>2026-07-08</sub> |
+| **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | Early-stage, mostly rule-based local scanner that checks agent skills and MCP tool descriptions for prompt injection, credential reads, remote-exec installs and persistence before install, with lockfile pinning and drift checks. Apache-2.0. | `Universal` `Claude Code` `Codex` `Cursor` | `/plugin marketplace add Frank-Masciopinto/ironheights` | — | — |
 
 ## Marketplaces, Specs & Tooling
 
