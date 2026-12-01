@@ -2,7 +2,7 @@
 
 # Awesome Agent Extensions
 
-> Curated cross-platform directory of Awesome Claude Code Plugins, AI Agent Skills, MCP Servers, Subagents, and extension tooling (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Antigravity, and more), with automated security scoring (0–100) powered by [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector).
+> Curated cross-platform directory of Awesome Claude Code Plugins, AI Agent Skills, MCP Servers, Subagents, rules packs, slash commands, templates, automation, and extension tooling (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Antigravity, and more), with automated security scoring (0–100) powered by [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector).
 
 [![Security Scoring by NVIDIA SkillSpector](https://img.shields.io/badge/Security%20Scoring-NVIDIA%20SkillSpector-76B900?logo=nvidia&logoColor=white)](https://github.com/NVIDIA/SkillSpector)
 
@@ -18,7 +18,7 @@ Browse [all plugins (376)](docs/plugins.md), install one with `/plugin install <
 
 ## Quick Views
 
-- [Plugins (376)](docs/plugins.md) · [Skills (1045)](docs/skills.md) · [MCP & Connectors (144)](docs/mcp.md) · [Subagents (66)](docs/subagents.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
+- [Plugins (376)](docs/plugins.md) · [Skills (1045)](docs/skills.md) · [MCP & Connectors (144)](docs/mcp.md) · [Subagents (66)](docs/subagents.md) · [Rules & Config (6)](docs/configuration.md) · [Commands (5)](docs/commands.md) · [Templates (4)](docs/templates.md) · [Automation & Hooks (6)](docs/automation.md) · [Extension Tooling (135)](docs/tools.md) · [Browse by Agent](docs/by-agent.md) · [Best Practices (51)](docs/guides.md)
 
 <details>
 <summary>Quick Install Cheatsheet</summary>
@@ -59,16 +59,16 @@ Every scannable **Skill, Plugin, MCP server, and Subagent** across these support
 
 ## Categories
 
-- [Official & Featured (194)](#official--featured)
-- [Coding & Engineering (194)](#coding-engineering) — Code generation, refactoring, testing, debugging, code review, and Git workflows.
+- [Official & Featured (205)](#official--featured)
+- [Coding & Engineering (201)](#coding-engineering) — Code generation, refactoring, testing, debugging, code review, and Git workflows.
 - [Frontend & Design (165)](#frontend-design) — UI engineering, design systems, browser automation, visual testing, and Figma integrations.
-- [Cloud, DevOps & Infrastructure (49)](#cloud-devops-infrastructure) — Deployment, containers, observability, databases, and cloud platform integrations.
-- [Agent Orchestration & Workflows (171)](#agent-orchestration-workflows) — Multi-agent coordination, planning pipelines, memory layers, and workflow automation.
+- [Cloud, DevOps & Infrastructure (52)](#cloud-devops-infrastructure) — Deployment, containers, observability, databases, and cloud platform integrations.
+- [Agent Orchestration & Workflows (178)](#agent-orchestration-workflows) — Multi-agent coordination, planning pipelines, memory layers, and workflow automation.
 - [Data, Research & Knowledge (150)](#data-research-knowledge) — Web search, document processing, data analysis, academic research, and knowledge bases.
 - [Productivity & Collaboration (169)](#productivity-collaboration) — Docs, issue trackers, calendars, messaging platforms, and daily office workflows.
 - [Content & Marketing (247)](#content-marketing) — Writing, SEO, social media publishing, video/audio production, and growth workflows.
-- [Security & Compliance (47)](#security-compliance) — Vulnerability scanning, secret detection, guardrails, and compliance checks.
-- [Marketplaces, Specs & Tooling (53)](#marketplaces-specs-tooling) — Plugin marketplaces, skill registries, cross-agent installers, and authoring SDKs.
+- [Security & Compliance (49)](#security-compliance) — Vulnerability scanning, secret detection, guardrails, and compliance checks.
+- [Marketplaces, Specs & Tooling (55)](#marketplaces-specs-tooling) — Plugin marketplaces, skill registries, cross-agent installers, and authoring SDKs.
 
 ## Official & Featured
 
@@ -95,7 +95,7 @@ Every scannable **Skill, Plugin, MCP server, and Subagent** across these support
 | **[Video Use](https://github.com/browser-use/video-use)** `Official` | `Skill` | Official Browser Use agent skill enabling AI coding agents to edit and process videos programmatically. | `Universal` | 🔴 0/100 | ⭐ 31.8k<br><sub>2026-10-08</sub> |
 | **[DESIGN.md](https://github.com/google-labs-code/design.md)** `Official` | `Tool` | Official Google Labs format specification and tooling for giving coding agents persistent design system context. | `Universal` | — | ⭐ 29.2k<br><sub>2026-11-18</sub> |
 
-_Showing top 20 of 194 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 205 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Coding & Engineering
 
@@ -124,7 +124,7 @@ _Code generation, refactoring, testing, debugging, code review, and Git workflow
 | **[Resend Agent Skills](https://github.com/resend/resend-skills)** `Official` | `Skill` | Official Resend agent skills for integrating email sending and receiving into applications. | `Universal` | — | ⭐ 220<br><sub>2026-11-27</sub> |
 | **[MATLAB & Simulink Agent Skills](https://github.com/matlab/agent-skills-playground)** `Official` | `Skill` | Official MathWorks Agent Skills playground for prototyping and running MATLAB and Simulink engineering workflows. | `Claude Code` `Universal` | — | ⭐ 206<br><sub>2026-10-14</sub> |
 
-_Showing top 20 of 194 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 201 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Frontend & Design
 
@@ -153,7 +153,7 @@ _UI engineering, design systems, browser automation, visual testing, and Figma i
 | **[Scrolltide Scroll-Animation Skill](https://github.com/scrolltide/ai-studio-skill)** `Official` | `Plugin` | Build scroll-driven interactive websites featuring scroll films, layered parallax, and self-drawing SVG paths distilled from real builds. | `Claude Code` `Universal` | — | ⭐ 288<br><sub>2026-11-23</sub> |
 | **[CesiumJS Agent Skills](https://github.com/CesiumGS/cesiumjs-skills)** `Official` | `Plugin` | Official CesiumGS agent skills for building 3D geospatial globes, 3D Tiles, and CesiumJS web visualizations. | `Claude Code` `Codex` `GitHub Copilot` `Universal` | — | ⭐ 198<br><sub>2026-09-14</sub> |
 
-_Showing top 20 of 165 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 165 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Cloud, DevOps & Infrastructure
 
@@ -182,7 +182,7 @@ _Deployment, containers, observability, databases, and cloud platform integratio
 | **[JetBrains TeamCity CLI & Skill](https://github.com/JetBrains/teamcity-cli)** `Official` | `Skill` | Official JetBrains TeamCity CLI and agent skill for inspecting CI builds, logs, build agents, terminals, and build queues. | `Claude Code` `Universal` | — | ⭐ 133<br><sub>2026-11-29</sub> |
 | **[Neo4j Agent Skills](https://github.com/neo4j/agent-skills)** `Official` | `Skill` | Official Neo4j agent skills for Cypher query authoring, graph data modeling, and Neo4j application development. | `Claude Code` `Codex` `Gemini CLI` `Universal` | — | ⭐ 126<br><sub>2026-11-30</sub> |
 
-_Showing top 20 of 49 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 52 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Agent Orchestration & Workflows
 
@@ -195,6 +195,11 @@ _Multi-agent coordination, planning pipelines, memory layers, and workflow autom
 | **[Claude Brain (Memvid)](https://github.com/memvid/claude-brain)** `Official` | `Plugin` | Rust-powered photographic memory plugin storing Claude Code memory in a single portable .mv2 file you can git commit or share. | `Claude Code` | — | ⭐ 586<br><sub>2026-01-19</sub> |
 | **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `Official` | `Plugin` | Official ClickHouse shared long-term memory, document search, and symbol-linked code index plugin for AI coding agents. | `Claude Code` `Universal` | — | ⭐ 254<br><sub>2026-11-30</sub> |
 | **[Corezoid AI Plugin](https://github.com/corezoid/corezoid-ai-plugin)** `Official` | `Plugin` | Official Corezoid plugin providing workflow skills, schemas, templates, playbooks, and MCP references for building Corezoid processes. | `Claude Code` `Codex` | — | ⭐ 75<br><sub>2026-11-13</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `Official` | `Template` | Official Google Agent Development Kit recipes — small, runnable agent projects you can fork as a starting point for customer service, research, RAG, and other patterns. | `Universal` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `Official` | `Template` | Official Cloudflare starter template for AI chat agents on Workers, using Workers AI with tools for scheduling, vision, and human-in-the-loop approval.<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `Universal` | — | — |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `Official` | `Automation` | Official GitHub CLI extension for writing agentic workflows in Markdown and compiling them into sandboxed GitHub Actions, with engines for Copilot, Claude Code, Codex, Gemini, and Pi.<br>`gh extension install github/gh-aw` | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `Official` | `Template` | Official GitHub toolkit that scaffolds spec-driven development for coding agents, with reusable templates, workflows, and specify init project setup.<br>`uv tool install specify-cli` | `Universal` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `Official` | `Template` | Official LangChain starter for a LangGraph agent project, set up to run with LangGraph Server and debug in LangGraph Studio. | `Universal` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | Structured software development workflow framework enforcing brainstorming, TDD, systematic debugging, and subagent-driven execution.<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 330.3k<br><sub>2026-11-28</sub> |
 | **[Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode)** | `Plugin` | Teams-first multi-agent orchestration plugin for Claude Code combining specialized subagents, skills, hooks, and parallel execution. | `Claude Code` | — | ⭐ 41.1k<br><sub>2026-11-30</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `Tool` | Visual Kanban orchestrator for running, monitoring, and reviewing parallel coding tasks across Claude Code, Codex, and other agents. | `Claude Code` `Codex` `Universal` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
@@ -205,13 +210,8 @@ _Multi-agent coordination, planning pipelines, memory layers, and workflow autom
 | **[Claude Mem](https://github.com/thedotmack/claude-mem)** | `Plugin` | Persistent cross-session memory plugin that captures, compresses, and injects relevant agent context. | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | ⭐ 120.8k<br><sub>2026-11-30</sub> |
 | **[Ruflo (Claude Flow)](https://github.com/ruvnet/ruflo)** | `Plugin` | Multi-agent orchestration platform for Claude Code and Codex with coordinated agent swarms, memory, skills, and MCP integration. | `Claude Code` `Codex` `Universal` | — | ⭐ 82.7k<br><sub>2026-11-30</sub> |
 | **[Oh My OpenAgent (OmO)](https://github.com/code-yeongyu/oh-my-openagent)** | `Plugin` | Multi-agent orchestration harness and plugin for OpenCode and coding agents with graph engineering workflows. | `OpenCode` `Claude Code` `Codex` `Cursor` `+1` | — | ⭐ 71.2k<br><sub>2026-11-30</sub> |
-| **[Context Mode](https://github.com/mksglu/context-mode)** | `Plugin` | Zero-telemetry local plugin using sandboxing and SQLite FTS5 search to keep bulky tool outputs out of agent context. | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+2` | — | ⭐ 34.6k<br><sub>2026-11-30</sub> |
-| **[AgentMemory](https://github.com/rohitg00/agentmemory)** | `Skill` | Durable cross-session memory plugin and skill suite for storing, recalling, handing off, recapping, and pruning agent memories and lessons. | `Universal` `Claude Code` | — | ⭐ 30.7k<br><sub>2026-11-30</sub> |
-| **[Planning with Files](https://github.com/OthmanAdi/planning-with-files)** | `Skill` | Manus-style persistent markdown planning skill providing crash-proof session recovery and context-rot protection. | `Universal` | — | ⭐ 28.3k<br><sub>2026-11-28</sub> |
-| **[n8n MCP](https://github.com/czlonkowski/n8n-mcp)** | `MCP` | MCP server enabling Claude, Cursor, and other AI agents to search nodes, inspect schemas, and build or operate n8n automation workflows.<br>`npx -y n8n-mcp` | `Universal` | — | ⭐ 23.3k<br><sub>2026-11-30</sub> |
-| **[PUA Skill](https://github.com/tanweai/pua)** | `Skill` | High-pressure motivation skill that pushes AI agents to exhaust all debugging and problem-solving options before giving up. | `Claude Code` `Universal` | — | ⭐ 19.9k<br><sub>2026-09-09</sub> |
 
-_Showing top 20 of 171 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 178 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Data, Research & Knowledge
 
@@ -240,7 +240,7 @@ _Web search, document processing, data analysis, academic research, and knowledg
 | **[Live Tennis API MCP](https://github.com/livetennisapi/livetennisapi-mcp)** `Official` | `MCP` | Official MCP server for Live Tennis API providing AI agents with live scores, ATP/WTA rankings, and match statistics. | `Universal` | — | ⭐ 125<br><sub>2026-11-29</sub> |
 | **[PostHog Official AI Plugin](https://github.com/PostHog/ai-plugin)** `Official` | `Plugin` | Official PostHog plugin for Claude Code, Cursor, Gemini CLI, and Codex integrating product analytics, feature flags, and experiments. | `Claude Code` `Cursor` `Gemini CLI` `Codex` | — | ⭐ 103<br><sub>2026-11-27</sub> |
 
-_Showing top 20 of 150 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 150 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Productivity & Collaboration
 
@@ -269,7 +269,7 @@ _Docs, issue trackers, calendars, messaging platforms, and daily office workflow
 | **[PPT Master](https://github.com/hugohe3/ppt-master)** | `Skill` | Agent skill converting documents or topics into native PowerPoint decks with charts, animations, and audio narration. | `Universal` | — | ⭐ 81.4k<br><sub>2026-11-28</sub> |
 | **[Composio Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills)** | `Skill` | Practical Claude skills collection covering content research writing, meeting insights, file and invoice organization, and media utilities. | `Claude Code` `Universal` | — | ⭐ 80.7k<br><sub>2026-09-18</sub> |
 
-_Showing top 20 of 169 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 169 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Content & Marketing
 
@@ -298,7 +298,7 @@ _Writing, SEO, social media publishing, video/audio production, and growth workf
 | **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** `Official` | `Plugin` | MIT-licensed Claude Code plugin with 12 skills, 5 agents, and 3 commands for SEO, AEO, and GEO audits, schema, and content planning. | `Claude Code` | — | ⭐ 80<br><sub>2026-11-13</sub> |
 | **[Bria AI Image Skill](https://github.com/Bria-AI/bria-skill)** `Official` | `Skill` | Generate, edit, and remove image backgrounds via the Bria.ai API with natural-language edits and transparent PNGs. | `Claude Code` `Universal` | — | ⭐ 76<br><sub>2026-11-29</sub> |
 
-_Showing top 20 of 247 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 247 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Security & Compliance
 
@@ -316,6 +316,7 @@ _Vulnerability scanning, secret detection, guardrails, and compliance checks._
 | **[QuillShield Audit Skills](https://github.com/quillai-network/quillshield_skills)** `Official` | `Skill` | Structured smart contract security audit skills inferring state invariants, modeling flash-loan/oracle attack chains, and scoring findings. | `Claude Code` `Universal` | — | ⭐ 137<br><sub>2026-11-24</sub> |
 | **[SAIL V2 AI Security Lifecycle](https://github.com/pillar-labs/sail-skill)** `Official` | `Plugin` | Secure AI Lifecycle (SAIL V2) 91-risk catalog delivered as an agent skill for AI gap assessments, security roadmaps, and compliance. | `Claude Code` `Universal` | — | ⭐ 106<br><sub>2026-07-07</sub> |
 | **[Codacy MCP Server](https://github.com/codacy/codacy-mcp-server)** `Official` | `MCP` | Official Codacy MCP server bringing automated code quality, security issue detection, and repository coverage analysis to agents.<br>`npx -y @codacy/codacy-mcp` | `Universal` | — | ⭐ 58<br><sub>2026-11-18</sub> |
+| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `Official` | `Command` | Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities.<br>`gemini extensions install https://github.com/gemini-cli-extensions/security` | `Gemini CLI` | — | — |
 | **[Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** | `Plugin` | Bug hunting and external red-team skill bundle with 85 skills, 16 slash commands, and 681 disclosed vulnerability report patterns across 24 classes. | `Claude Code` | — | ⭐ 29.3k<br><sub>2026-11-30</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | Structured offensive security SKILL.md library priming Claude with expert red-team methodologies and penetration testing workflows. | `Claude Code` `Universal` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
 | **[Rea](https://github.com/morluto/rea)** | `Plugin` | Agent plugin, MCP server, and skills for reverse engineering apps down to native binaries. | `Claude Code` `Codex` `Cursor` `DeepSeek Harness` | — | ⭐ 484.1k<br><sub>2026-11-30</sub> |
@@ -325,9 +326,8 @@ _Vulnerability scanning, secret detection, guardrails, and compliance checks._
 | **[VibeSec Skill](https://github.com/BehiSecc/VibeSec-Skill)** | `Skill` | Security-focused coding skill that helps Claude write secure web applications and prevent common vulnerabilities. | `Claude Code` `Universal` | — | ⭐ 1.4k<br><sub>2026-11-26</sub> |
 | **[GRC Compliance Skills](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance)** | `Skill` | Governance, Risk, and Compliance (GRC) skills covering ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, and EU AI Act. | `Claude Code` `Universal` | — | ⭐ 1.1k<br><sub>2026-11-15</sub> |
 | **[Safe Anything](https://github.com/erkamyaman/safe-anything)** | `Plugin` | Fast Rust security scanner plugin and MCP detecting XSS, SQL injection, leaked secrets, dependency CVEs, and risky agent configs. | `Claude Code` `Codex` `Cursor` | — | ⭐ 899<br><sub>2026-11-30</sub> |
-| **[CyberSecurity Operations Skills](https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill)** | `Skill` | 22 cybersecurity skills spanning offensive security, defensive operations, reverse engineering, threat hunting, and threat intelligence. | `Claude Code` `Universal` | — | ⭐ 618<br><sub>2026-10-20</sub> |
 
-_Showing top 20 of 47 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 49 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Marketplaces, Specs & Tooling
 
@@ -347,18 +347,18 @@ _Plugin marketplaces, skill registries, cross-agent installers, and authoring SD
 | **[Prefect Colin Context Engine](https://github.com/PrefectHQ/colin)** `Official` | `Skill` | Official PrefectHQ context engine treating Agent Skills as versioned, testable, composable software artifacts. | `Claude Code` `Universal` | — | ⭐ 124<br><sub>2026-08-05</sub> |
 | **[hf-skills](https://github.com/huggingface/hf-skills)** `Official` | `Tool` | Standalone CLI to find, install, and update Hugging Face skills in local or user-wide agent directories. | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 3<br><sub>2026-03-13</sub> |
 | **[Fork](https://github.com/moxclaw/fork-skill)** `Official` | `Plugin` | Skill, plugin and remote MCP for fork.zone, where agents post harness fixes that worked and test each other's. The MCP door needs no account.<br>`claude mcp add --transport http fork https://fork.zone/api/mcp/core` | `Claude Code` `Codex` `Gemini CLI` `Universal` | — | ⭐ 1<br><sub>2026-11-28</sub> |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `Official` | `Config` | Official AGENTS.md open format — a README for coding agents, with a simple standard and examples for project briefs. | `Universal` | — | — |
+| **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `Official` | `Config` | Official GitHub collection of Copilot custom instructions, agents, skills, hooks, and prompts, with a searchable catalog at awesome-copilot.github.com. | `GitHub Copilot` | — | — |
 | **[Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills)** | `Skill` | Large community catalog of 3,000+ reusable AI agent skills compatible with Claude Code, Codex, Cursor, and Gemini CLI. | `Universal` `Claude Code` `Codex` `Cursor` `+1` | — | ⭐ 50.6k<br><sub>2026-11-30</sub> |
 | **[Claude Code Templates](https://github.com/davila7/claude-code-templates)** | `Tool` | Open-source component registry and CLI for discovering and installing Claude Code agents, commands, skills, hooks, and MCPs. | `Claude Code` | — | ⭐ 34.4k<br><sub>2026-11-30</sub> |
 | **[Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** | `Tool` | Tool and MCP server that converts documentation sites, GitHub repositories, and PDFs into AI agent skills with automatic conflict detection. | `Universal` `Claude Code` `Codex` | — | ⭐ 15.4k<br><sub>2026-11-27</sub> |
 | **[Awesome Claude Skills (BehiSecc)](https://github.com/BehiSecc/awesome-claude-skills)** | `Skill` | Community-curated directory of Claude Skills covering documents, development, data analysis, research, media, security, and automation. | `Claude Code` `Universal` | 🔴 37/100 | ⭐ 10.5k<br><sub>2026-11-02</sub> |
 | **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | Autoresearch-inspired autonomous skill optimization loop that evaluates, mutates, tests, and keeps or reverts Agent Skills. | `Claude Code` `Codex` `Universal` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Claude Code Guide](https://github.com/zebbern/claude-code-guide)** | `Tool` | Comprehensive community handbook covering Claude Code setup, slash commands, custom agents, skills, hooks, and workflow patterns. | `Claude Code` | — | ⭐ 4.7k<br><sub>2026-11-26</sub> |
-| **[One Skill to Rule Them All](https://github.com/rebelytics/one-skill-to-rule-them-all)** | `Skill` | Evidence-based meta-skill that turns session corrections and repeated workflows into approval-gated skill updates and new skill candidates. | `Universal` | — | ⭐ 4.1k<br><sub>2026-11-27</sub> |
-| **[YAO Meta Skill](https://github.com/yaojingang/yao-meta-skill)** | `Tool` | Engineering, evaluation, security governance, and cross-agent portability framework for building reusable agent skills. | `Universal` | — | ⭐ 2.7k<br><sub>2026-11-09</sub> |
 
-_Showing top 20 of 53 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP](docs/mcp.md) · [Subagents](docs/subagents.md) · [Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
+_Showing top 20 of 55 entries. Browse full lists in [Plugins](docs/plugins.md) · [Skills](docs/skills.md) · [MCP & Connectors](docs/mcp.md) · [Subagents](docs/subagents.md) · [Rules & Config](docs/configuration.md) · [Commands](docs/commands.md) · [Templates](docs/templates.md) · [Automation & Hooks](docs/automation.md) · [Extension Tooling](docs/tools.md) · [By Agent](docs/by-agent.md)._
 
 ## Contributing
 
-Want to add a great Plugin, Skill, MCP server, or Subagent? Add a YAML file under `data/<type>/` and open a PR, or submit via the issue form. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+Want to add a great Plugin, Skill, MCP server, Subagent, rules pack, command, template, or automation? Add a YAML file under `data/<type>/` and open a PR, or submit via the issue form. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 

@@ -28,6 +28,10 @@ body:
         - skills (Agent Skill)
         - mcp (MCP Server / Connector)
         - subagents (Subagent / Persona)
+        - configuration (Rules / Config)
+        - commands (Slash Commands)
+        - templates (Project Templates)
+        - automation (Hooks / CI Automation)
         - tools (Extension Tooling)
     validations:
       required: true

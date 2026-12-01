@@ -1,0 +1,11 @@
+name: Gemini CLI Security Extension
+repo: https://github.com/gemini-cli-extensions/security
+category: security
+official: true
+agents: [gemini-cli]
+tags: [official, security, slash-commands, osv]
+install:
+  gemini-cli: gemini extensions install https://github.com/gemini-cli-extensions/security
+description:
+  en: Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities.
+  zh: Google 官方 Gemini CLI 安全扩展，提供 /security:analyze 与 /security:scan-deps 命令，用于审查代码变更与依赖漏洞。

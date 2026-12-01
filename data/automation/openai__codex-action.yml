@@ -1,0 +1,11 @@
+name: Codex GitHub Action
+repo: https://github.com/openai/codex-action
+category: cloud-devops
+official: true
+agents: [codex]
+tags: [official, github-action, ci, code-review]
+install:
+  github-actions: "uses: openai/codex-action@v1"
+description:
+  en: Official OpenAI GitHub Action for running Codex in CI with tight permission profiles, useful for pull request review and other automated agent jobs.
+  zh: OpenAI 官方 GitHub Action，可在 CI 中以受控权限运行 Codex，适用于 Pull Request 审查及其他自动化 Agent 任务。

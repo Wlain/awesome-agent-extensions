@@ -6,7 +6,7 @@
 
 > 🛡️ 安全分由官方 GitHub Actions 使用 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 自动扫描生成（满分 100，越高越安全：🟢 80–100 · 🟡 50–79 · 🔴 0–49），不可手动提交。
 
-## 通用 (844)
+## 通用 (852)
 
 最佳实践：[通用 AI Agent 最佳实践 (4)](guides.zh.md#通用-ai-agent-最佳实践)
 
@@ -164,6 +164,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
@@ -852,12 +857,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Claude Code (1239)
+## Claude Code (1253)
 
 安装参考：`/plugin install <owner>/<repo>`
 
@@ -1045,6 +1053,13 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Claude Code GitHub Action](https://github.com/anthropics/claude-code-action)** `官方` | `自动化` | Anthropic 官方 GitHub Action，可在 Issue 与 Pull Request 中运行 Claude Code，响应 @claude 提及、审查改动，或在任意工作流事件中自动执行任务。<br>`uses: anthropics/claude-code-action@v1` | `Claude Code` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `官方` | `自动化` | GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。<br>`gh extension install github/gh-aw` | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 330.3k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.1k<br><sub>2026-11-30</sub> |
 | **[Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode)** | `Plugin` | 面向团队协作的 Claude Code 多 Agent 编排插件，整合专业子代理、技能、Hooks 与并行执行工作流。 | `Claude Code` | — | ⭐ 41.1k<br><sub>2026-11-30</sub> |
@@ -2098,14 +2113,21 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
 | **[Agon](https://github.com/AutoResearch-Factory/Agon)** | `Plugin` | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | 🔴 0/100 | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md)** | `规则` | 精选自真实开源项目的 CLAUDE.md 示例，附分析、质量标准与模板，帮助为代码库编写 Claude Code 入门说明。 | `Claude Code` | — | — |
+| **[Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery)** | `自动化` | Claude Code Hooks 实战参考仓库，提供可复制的示例，覆盖钩子生命周期、校验流程与团队自动化模式。 | `Claude Code` | — | — |
+| **[Claude Command Suite](https://github.com/qdhenry/Claude-Command-Suite)** | `命令` | 面向 Claude Code 的专业斜杠命令套件，提供 200+ 分命名空间命令，并附带用于审查、测试与发布流程的 Skills 和子代理。<br>`./install.sh` | `Claude Code` | — | — |
+| **[Cursor Commands](https://github.com/hamzafer/cursor-commands)** | `命令` | 精选的 Cursor 斜杠命令合集，以 Markdown 存放于 .cursor/commands/，并提供 Claude Code 版本。 | `Cursor` `Claude Code` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Codex (1018)
+## Codex (1028)
 
 安装参考：`npx skills add <owner>/<repo>`
 
@@ -2279,6 +2301,13 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[Codex GitHub Action](https://github.com/openai/codex-action)** `官方` | `自动化` | OpenAI 官方 GitHub Action，可在 CI 中以受控权限运行 Codex，适用于 Pull Request 审查及其他自动化 Agent 任务。<br>`uses: openai/codex-action@v1` | `Codex` | — | — |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `官方` | `自动化` | GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。<br>`gh extension install github/gh-aw` | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 330.3k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.1k<br><sub>2026-11-30</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
@@ -3127,12 +3156,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Cursor (920)
+## Cursor (931)
 
 最佳实践：[Cursor 最佳实践 (4)](guides.zh.md#cursor-最佳实践)
 
@@ -3302,6 +3334,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 330.3k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.1k<br><sub>2026-11-30</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
@@ -4054,12 +4091,18 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules)** | `规则` | 按框架与语言整理的 Cursor 项目规则精选合集，采用现代 .mdc 格式，可直接复制到 .cursor/rules/。 | `Cursor` | — | — |
+| **[Awesome Cursor Rules MDC](https://github.com/sanjeed5/awesome-cursor-rules-mdc)** | `规则` | 面向常用库的 Cursor .mdc 规则合集，在 rules-mdc/ 下提供可直接使用的规则文件，并附带生成器。 | `Cursor` | — | — |
+| **[Cursor Commands](https://github.com/hamzafer/cursor-commands)** | `命令` | 精选的 Cursor 斜杠命令合集，以 Markdown 存放于 .cursor/commands/，并提供 Claude Code 版本。 | `Cursor` `Claude Code` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Gemini CLI (890)
+## Gemini CLI (902)
 
 最佳实践：[Gemini CLI 最佳实践 (3)](guides.zh.md#gemini-cli-最佳实践)
 
@@ -4224,6 +4267,14 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `官方` | `命令` | Google 官方 Gemini CLI 安全扩展，提供 /security:analyze 与 /security:scan-deps 命令，用于审查代码变更与依赖漏洞。<br>`gemini extensions install https://github.com/gemini-cli-extensions/security` | `Gemini CLI` | — | — |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `官方` | `自动化` | GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。<br>`gh extension install github/gh-aw` | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
+| **[Run Gemini CLI](https://github.com/google-github-actions/run-gemini-cli)** `官方` | `自动化` | Google 官方 GitHub Action，通过 Gemini CLI 在定时或事件触发下完成 Issue 分诊、PR 审查，以及按需的 @gemini-cli 协作。<br>`/setup-github` | `Gemini CLI` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
@@ -4951,12 +5002,16 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Gemini CLI Custom Commands](https://github.com/palladius/gemini-cli-custom-commands)** | `命令` | 社区维护的 Gemini CLI 与 Antigravity 命令与技能包，已收录于官方 Gemini CLI Extensions 目录，覆盖 Git、GitHub、GCP 与日常开发流程。<br>`gemini extensions install https://github.com/palladius/gemini-cli-custom-commands` | `Gemini CLI` `Antigravity` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## OpenCode (883)
+## OpenCode (891)
 
 最佳实践：[OpenCode 最佳实践 (3)](guides.zh.md#opencode-最佳实践)
 
@@ -5119,6 +5174,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 330.3k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.1k<br><sub>2026-11-30</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
@@ -5841,12 +5901,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Antigravity (866)
+## Antigravity (875)
 
 最佳实践：[Antigravity 最佳实践 (4)](guides.zh.md#antigravity-最佳实践)
 
@@ -6005,6 +6068,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.1k<br><sub>2026-11-30</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
@@ -6714,12 +6782,16 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[Gemini CLI Custom Commands](https://github.com/palladius/gemini-cli-custom-commands)** | `命令` | 社区维护的 Gemini CLI 与 Antigravity 命令与技能包，已收录于官方 Gemini CLI Extensions 目录，覆盖 Git、GitHub、GCP 与日常开发流程。<br>`gemini extensions install https://github.com/palladius/gemini-cli-custom-commands` | `Gemini CLI` `Antigravity` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## GitHub Copilot (870)
+## GitHub Copilot (880)
 
 最佳实践：[GitHub Copilot 最佳实践 (4)](guides.zh.md#github-copilot-最佳实践)
 
@@ -6878,6 +6950,13 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `官方` | `规则` | GitHub 官方整理的 Copilot 自定义指令、Agent、Skills、Hooks 与提示词合集，并在 awesome-copilot.github.com 提供可搜索目录。 | `GitHub Copilot` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `官方` | `自动化` | GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。<br>`gh extension install github/gh-aw` | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.1k<br><sub>2026-11-30</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
@@ -7591,12 +7670,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Windsurf (850)
+## Windsurf (858)
 
 最佳实践：[Windsurf 最佳实践 (4)](guides.zh.md#windsurf-最佳实践)
 
@@ -7755,6 +7837,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
@@ -8448,12 +8535,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## DeepSeek Harness (859)
+## DeepSeek Harness (867)
 
 最佳实践：[DeepSeek Harness 最佳实践 (3)](guides.zh.md#deepseek-harness-最佳实践)
 
@@ -8611,6 +8701,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
@@ -9314,12 +9409,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Kiro (844)
+## Kiro (852)
 
 最佳实践：[Kiro 最佳实践 (5)](guides.zh.md#kiro-最佳实践)
 
@@ -9477,6 +9575,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
@@ -10165,12 +10268,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Cline (844)
+## Cline (852)
 
 最佳实践：[Cline 最佳实践 (4)](guides.zh.md#cline-最佳实践)
 
@@ -10328,6 +10434,11 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
@@ -11016,12 +11127,15 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |
 | **[Ironheights](https://github.com/Frank-Masciopinto/ironheights)** | `Plugin` | 早期、以规则为主的本地扫描器，在安装前检查 Agent 技能与 MCP 工具描述中的提示词注入、凭据读取、远程执行安装与持久化风险，并支持锁文件固定与漂移检测。Apache-2.0。<br>`/plugin marketplace add Frank-Masciopinto/ironheights` | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 
-## Pi (844)
+## Pi (853)
 
 最佳实践：[Pi 最佳实践 (4)](guides.zh.md#pi-最佳实践)
 
@@ -11179,6 +11293,12 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | `模板` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | — | — |
+| **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | `规则` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | — | — |
+| **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | `模板` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。<br>`npx create-cloudflare@latest --template cloudflare/agents-starter` | `通用` | — | — |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `官方` | `自动化` | GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。<br>`gh extension install github/gh-aw` | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | — | — |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | `模板` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。<br>`uv tool install specify-cli` | `通用` | — | — |
+| **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | `模板` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-11-30</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 14.9k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 11.7k<br><sub>2026-11-17</sub> |
@@ -11867,6 +11987,9 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-11-30</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | `规则` | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。<br>`npx skills add ciembor/agent-rules-books --all` | `通用` `Claude Code` `Cursor` `Codex` | — | — |
+| **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | — |
+| **[Destructive Command Guard](https://github.com/Dicklesworthstone/destructive_command_guard)** | `自动化` | 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。<br>`dcg install` | `通用` `Claude Code` `Cursor` `GitHub Copilot` `+5` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Google Events API](https://github.com/johnisanerd/Apify-Google-Events-API)** | `MCP` | 托管 MCP 与 JSON API，搜索 Google Events 中的音乐会、会议、节庆、体育赛事、戏剧和线上活动，并以结构化 JSON 返回标题、日期、场馆、购票链接和地图预览。<br>`claude mcp add --transport http apify "https://mcp.apify.com/?tools=actors,docs,johnvc/google-events-api---access-google-events-data"` | `Claude Code` `Cursor` `通用` | — | — |

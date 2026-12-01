@@ -1,0 +1,11 @@
+name: GitHub Agentic Workflows
+repo: https://github.com/github/gh-aw
+category: orchestration
+official: true
+agents: [copilot, claude-code, codex, gemini-cli, pi]
+tags: [official, github-actions, agentic-workflows, cli]
+install:
+  gh: gh extension install github/gh-aw
+description:
+  en: Official GitHub CLI extension for writing agentic workflows in Markdown and compiling them into sandboxed GitHub Actions, with engines for Copilot, Claude Code, Codex, Gemini, and Pi.
+  zh: GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。

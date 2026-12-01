@@ -1,0 +1,11 @@
+name: Cloudflare Agents Starter
+repo: https://github.com/cloudflare/agents-starter
+category: orchestration
+official: true
+agents: [universal]
+tags: [official, cloudflare, starter, workers-ai]
+install:
+  npx: npx create-cloudflare@latest --template cloudflare/agents-starter
+description:
+  en: Official Cloudflare starter template for AI chat agents on Workers, using Workers AI with tools for scheduling, vision, and human-in-the-loop approval.
+  zh: Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。

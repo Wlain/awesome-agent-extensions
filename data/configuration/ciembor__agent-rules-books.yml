@@ -1,0 +1,11 @@
+name: Agent Rules from Programming Books
+repo: https://github.com/ciembor/agent-rules-books
+category: coding
+official: false
+agents: [universal, claude-code, cursor, codex]
+tags: [agents-md, skills, clean-code, architecture]
+install:
+  skills-cli: npx skills add ciembor/agent-rules-books --all
+description:
+  en: AGENTS.md rules and skills for Codex, Cursor, and Claude Code, distilled from classic software engineering books on clean code, refactoring, DDD, and architecture.
+  zh: 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。

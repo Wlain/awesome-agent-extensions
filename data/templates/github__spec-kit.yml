@@ -1,0 +1,11 @@
+name: GitHub Spec Kit
+repo: https://github.com/github/spec-kit
+category: orchestration
+official: true
+agents: [universal]
+tags: [official, spec-driven, templates, specify]
+install:
+  specify: uv tool install specify-cli
+description:
+  en: Official GitHub toolkit that scaffolds spec-driven development for coding agents, with reusable templates, workflows, and specify init project setup.
+  zh: GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。

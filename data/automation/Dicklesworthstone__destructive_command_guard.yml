@@ -1,0 +1,11 @@
+name: Destructive Command Guard
+repo: https://github.com/Dicklesworthstone/destructive_command_guard
+category: security
+official: false
+agents: [universal, claude-code, cursor, copilot, gemini-cli, codex, opencode, pi, antigravity]
+tags: [hooks, security, pre-tool-use, ci]
+install:
+  cli: dcg install
+description:
+  en: Cross-agent safety hook that blocks destructive shell, git, and filesystem commands before coding agents run them, with 50+ packs and a CI scan mode.
+  zh: 跨 Agent 安全 Hook，在编码 Agent 执行前拦截危险的 shell、Git 与文件系统命令，提供 50+ 规则包及 CI 扫描模式。

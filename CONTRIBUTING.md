@@ -1,6 +1,6 @@
 # Contributing to Awesome Agent Extensions / 参与贡献
 
-Thanks for helping curate high-quality AI Agent Plugins, Skills, MCP Servers, Subagents, and extension tooling!
+Thanks for helping curate high-quality AI Agent Plugins, Skills, MCP Servers, Subagents, rules packs, slash commands, templates, automation, and extension tooling!
 
 ## How to Submit / 提交方式
 
@@ -18,6 +18,10 @@ Choose the folder that matches the project's **primary form**:
 | `data/skills/` | Standalone Agent Skills (`SKILL.md`, workflows, scripts) |
 | `data/mcp/` | MCP Servers and external service connectors |
 | `data/subagents/` | Specialized subagent definitions and role-based personas |
+| `data/configuration/` | Rules packs, project briefs, and steering files (AGENTS.md, CLAUDE.md, Cursor Rules, Kiro Steering, Copilot instructions) |
+| `data/commands/` | Slash commands and reusable command prompts for coding agents |
+| `data/templates/` | Cloneable agent project templates and skill/plugin starter kits |
+| `data/automation/` | Hooks, CI-run agent workflows, and scheduled or event-driven automations |
 | `data/tools/` | Standalone tools for finding, installing, or managing agent extensions, such as cross-agent skill installers |
 | `data/guides/` | Agent guides & tips, grouped by agent ID (`data/guides/<agent-id>.yml`, each item with `title` and `url`) |
 

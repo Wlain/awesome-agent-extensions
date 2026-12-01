@@ -1,0 +1,9 @@
+name: Claude Code Hooks Mastery
+repo: https://github.com/disler/claude-code-hooks-mastery
+category: orchestration
+official: false
+agents: [claude-code]
+tags: [hooks, examples, lifecycle, validation]
+description:
+  en: Hands-on reference for Claude Code hooks, with copyable examples covering hook lifecycle events, validation flow, and team-based automation patterns.
+  zh: Claude Code Hooks 实战参考仓库，提供可复制的示例，覆盖钩子生命周期、校验流程与团队自动化模式。

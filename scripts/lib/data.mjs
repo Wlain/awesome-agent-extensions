@@ -58,6 +58,50 @@ export const KIND_DIRS = [
     },
   },
   {
+    id: 'configuration',
+    singular: 'configuration',
+    label: { en: 'Rules & Config', zh: '规则与配置', ja: 'ルール・設定' },
+    badge: { en: 'Config', zh: '规则', ja: '設定' },
+    description: {
+      en: 'Rules packs, project briefs, and steering files such as AGENTS.md, CLAUDE.md, Cursor Rules, and Kiro Steering.',
+      zh: '规则包、项目说明与导向文件，例如 AGENTS.md、CLAUDE.md、Cursor Rules 与 Kiro Steering。',
+      ja: 'AGENTS.md、CLAUDE.md、Cursor Rules、Kiro Steering などのルールパック、プロジェクトブリーフ、ステアリングファイル。',
+    },
+  },
+  {
+    id: 'commands',
+    singular: 'command',
+    label: { en: 'Commands', zh: '斜杠命令', ja: 'コマンド' },
+    badge: { en: 'Command', zh: '命令', ja: 'コマンド' },
+    description: {
+      en: 'Slash commands and reusable command prompts you can drop into coding agents.',
+      zh: '可直接放入编码 Agent 的斜杠命令与可复用命令提示词。',
+      ja: 'コーディングエージェントに追加できるスラッシュコマンドと再利用可能なコマンドプロンプト。',
+    },
+  },
+  {
+    id: 'templates',
+    singular: 'template',
+    label: { en: 'Templates', zh: '项目模板', ja: 'テンプレート' },
+    badge: { en: 'Template', zh: '模板', ja: 'テンプレート' },
+    description: {
+      en: 'Cloneable agent project templates and starter kits for skills, plugins, and agent workflows.',
+      zh: '可克隆的 Agent 项目模板，以及 Skill、Plugin 与 Agent 工作流的起始脚手架。',
+      ja: 'クローンして使える Agent プロジェクトテンプレートと、Skill / Plugin / ワークフローのスターターキット。',
+    },
+  },
+  {
+    id: 'automation',
+    singular: 'automation',
+    label: { en: 'Automation & Hooks', zh: '自动化与 Hooks', ja: '自動化・Hooks' },
+    badge: { en: 'Automation', zh: '自动化', ja: '自動化' },
+    description: {
+      en: 'Hooks, CI-run agent workflows, and scheduled or event-driven agent automations.',
+      zh: 'Hooks、在 CI 中运行的 Agent 工作流，以及定时或事件驱动的 Agent 自动化。',
+      ja: 'Hook、CI で実行する Agent ワークフロー、スケジュールまたはイベント駆動の Agent 自動化。',
+    },
+  },
+  {
     id: 'tools',
     singular: 'tool',
     label: { en: 'Extension Tooling', zh: '扩展管理工具', ja: '拡張ツール' },

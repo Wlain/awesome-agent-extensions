@@ -1,0 +1,9 @@
+name: Awesome GitHub Copilot
+repo: https://github.com/github/awesome-copilot
+category: marketplaces-tooling
+official: true
+agents: [copilot]
+tags: [official, copilot, instructions, prompts, agents, hooks]
+description:
+  en: Official GitHub collection of Copilot custom instructions, agents, skills, hooks, and prompts, with a searchable catalog at awesome-copilot.github.com.
+  zh: GitHub 官方整理的 Copilot 自定义指令、Agent、Skills、Hooks 与提示词合集，并在 awesome-copilot.github.com 提供可搜索目录。

@@ -1,0 +1,9 @@
+name: AGENTS.md
+repo: https://github.com/agentsmd/agents.md
+category: marketplaces-tooling
+official: true
+agents: [universal]
+tags: [official, agents-md, standard, project-brief]
+description:
+  en: Official AGENTS.md open format — a README for coding agents, with a simple standard and examples for project briefs.
+  zh: 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。

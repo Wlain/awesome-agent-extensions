@@ -1,0 +1,11 @@
+name: Claude Command Suite
+repo: https://github.com/qdhenry/Claude-Command-Suite
+category: coding
+official: false
+agents: [claude-code]
+tags: [slash-commands, code-review, testing, agents]
+install:
+  claude-code: ./install.sh
+description:
+  en: Professional Claude Code slash-command suite with 200+ namespaced commands, plus supporting skills and agents for review, testing, and release workflows.
+  zh: 面向 Claude Code 的专业斜杠命令套件，提供 200+ 分命名空间命令，并附带用于审查、测试与发布流程的 Skills 和子代理。

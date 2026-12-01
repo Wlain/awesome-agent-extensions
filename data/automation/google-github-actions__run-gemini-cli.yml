@@ -1,0 +1,11 @@
+name: Run Gemini CLI
+repo: https://github.com/google-github-actions/run-gemini-cli
+category: cloud-devops
+official: true
+agents: [gemini-cli]
+tags: [official, github-action, ci, code-review]
+install:
+  gemini-cli: /setup-github
+description:
+  en: Official Google GitHub Action that runs Gemini CLI for scheduled or event-driven issue triage, pull request review, and on-demand @gemini-cli collaboration.
+  zh: Google 官方 GitHub Action，通过 Gemini CLI 在定时或事件触发下完成 Issue 分诊、PR 审查，以及按需的 @gemini-cli 协作。

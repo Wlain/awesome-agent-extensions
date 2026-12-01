@@ -1,0 +1,11 @@
+name: Claude Code GitHub Action
+repo: https://github.com/anthropics/claude-code-action
+category: cloud-devops
+official: true
+agents: [claude-code]
+tags: [official, github-action, ci, code-review]
+install:
+  github-actions: "uses: anthropics/claude-code-action@v1"
+description:
+  en: Official Anthropic GitHub Action that runs Claude Code on issues and pull requests — respond to @claude mentions, review diffs, or automate tasks on any workflow event.
+  zh: Anthropic 官方 GitHub Action，可在 Issue 与 Pull Request 中运行 Claude Code，响应 @claude 提及、审查改动，或在任意工作流事件中自动执行任务。

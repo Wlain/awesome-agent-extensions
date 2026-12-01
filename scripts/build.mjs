@@ -60,6 +60,13 @@ function formatAgents(entryAgents, agentMap, lang) {
   return `${labels.slice(0, maxShow).join(' ')} \`+${labels.length - maxShow}\``;
 }
 
+
+function formatKindBrowseLinks(lang, suffix, extra = []) {
+  const links = KIND_DIRS.map((k) => `[${localized(k.label, lang)}](docs/${k.id}${suffix})`);
+  links.push(...extra);
+  return links.join(' · ');
+}
+
 function formatInstall(install) {
   if (!install || typeof install !== 'object') return '';
   const pairs = Object.entries(install);
@@ -159,13 +166,20 @@ function renderTable(entries, { lang, agentMap, kindMap, showKind = true, limit 
 
   const suffix = lang === 'zh' ? '.zh.md' : '.md';
   if (sorted.length > displayed.length) {
+    const extraBrowse =
+      lang === 'zh'
+        ? [`[按工具浏览](docs/by-agent${suffix})`]
+        : lang === 'ja'
+          ? [`[Agent 別](docs/by-agent${suffix})`]
+          : [`[By Agent](docs/by-agent${suffix})`];
+    const browseLinks = formatKindBrowseLinks(lang, suffix, extraBrowse);
     lines.push('');
     lines.push(
       lang === 'zh'
-        ? `_当前仅展示前 ${displayed.length} 条（共 ${sorted.length} 条）。完整列表请浏览 [Plugins](docs/plugins${suffix}) · [Skills](docs/skills${suffix}) · [MCP](docs/mcp${suffix}) · [Subagents](docs/subagents${suffix}) · [工具](docs/tools${suffix}) · [按工具浏览](docs/by-agent${suffix})。_`
+        ? `_当前仅展示前 ${displayed.length} 条（共 ${sorted.length} 条）。完整列表请浏览 ${browseLinks}。_`
         : lang === 'ja'
-          ? `_${displayed.length} 件を表示しています（全 ${sorted.length} 件）。完全な一覧は [Plugins](docs/plugins${suffix}) · [Skills](docs/skills${suffix}) · [MCP](docs/mcp${suffix}) · [Subagents](docs/subagents${suffix}) · [Tooling](docs/tools${suffix}) · [Agent 別](docs/by-agent${suffix}) をご覧ください。_`
-        : `_Showing top ${displayed.length} of ${sorted.length} entries. Browse full lists in [Plugins](docs/plugins${suffix}) · [Skills](docs/skills${suffix}) · [MCP](docs/mcp${suffix}) · [Subagents](docs/subagents${suffix}) · [Tooling](docs/tools${suffix}) · [By Agent](docs/by-agent${suffix})._`
+          ? `_${displayed.length} 件を表示しています（全 ${sorted.length} 件）。完全な一覧は ${browseLinks} をご覧ください。_`
+        : `_Showing top ${displayed.length} of ${sorted.length} entries. Browse full lists in ${browseLinks}._`
     );
   }
 
@@ -186,10 +200,10 @@ function renderMainReadme(
   lines.push('# Awesome Agent Extensions\n');
   lines.push(
     isZh
-      ? '> 精选跨平台 Awesome Claude Code Plugins、AI Agent Skills、MCP Servers、Subagents 与扩展管理工具（支持 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Antigravity 等），内置基于 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 的自动化安全评分（满分 100）。\n'
+      ? '> 精选跨平台 Awesome Claude Code Plugins、AI Agent Skills、MCP Servers、Subagents、规则包、斜杠命令、模板、自动化与扩展管理工具（支持 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Antigravity 等），内置基于 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 的自动化安全评分（满分 100）。\n'
       : isJa
-        ? '> Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Antigravity などに対応した、Claude Code プラグイン、AI Agent Skills、MCP サーバー、Subagents、拡張ツールの横断型ディレクトリです。[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) による自動セキュリティスコア（0〜100）を掲載しています。\n'
-      : '> Curated cross-platform directory of Awesome Claude Code Plugins, AI Agent Skills, MCP Servers, Subagents, and extension tooling (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Antigravity, and more), with automated security scoring (0–100) powered by [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector).\n'
+        ? '> Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Antigravity などに対応した、Claude Code プラグイン、AI Agent Skills、MCP サーバー、Subagents、ルールパック、スラッシュコマンド、テンプレート、自動化、拡張ツールの横断型ディレクトリです。[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) による自動セキュリティスコア（0〜100）を掲載しています。\n'
+      : '> Curated cross-platform directory of Awesome Claude Code Plugins, AI Agent Skills, MCP Servers, Subagents, rules packs, slash commands, templates, automation, and extension tooling (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Antigravity, and more), with automated security scoring (0–100) powered by [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector).\n'
   );
   lines.push(
     isZh
@@ -424,10 +438,10 @@ function renderMainReadme(
   lines.push(isZh ? '## 参与贡献\n' : isJa ? '## コントリビューション\n' : '## Contributing\n');
   lines.push(
     isZh
-      ? '想推荐优秀的 Plugin、Skill、MCP 或 Subagent？只需在 `data/<类型>/` 下新增一个 YAML 文件并提 PR，或直接[提交推荐 Issue](.github/ISSUE_TEMPLATE/submit-plugin.yml)。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。\n'
+      ? '想推荐优秀的 Plugin、Skill、MCP、Subagent、规则包、斜杠命令、模板或自动化？只需在 `data/<类型>/` 下新增一个 YAML 文件并提 PR，或直接[提交推荐 Issue](.github/ISSUE_TEMPLATE/submit-plugin.yml)。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。\n'
       : isJa
-        ? '優れた Plugin、Skill、MCP サーバー、Subagent を推薦するには、`data/<type>/` に YAML ファイルを追加して PR を作成するか、Issue フォームから推薦を送信してください。詳しくは [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。\n'
-      : 'Want to add a great Plugin, Skill, MCP server, or Subagent? Add a YAML file under `data/<type>/` and open a PR, or submit via the issue form. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.\n'
+        ? '優れた Plugin、Skill、MCP サーバー、Subagent、ルールパック、コマンド、テンプレート、自動化を推薦するには、`data/<type>/` に YAML ファイルを追加して PR を作成するか、Issue フォームから推薦を送信してください。詳しくは [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。\n'
+      : 'Want to add a great Plugin, Skill, MCP server, Subagent, rules pack, command, template, or automation? Add a YAML file under `data/<type>/` and open a PR, or submit via the issue form. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.\n'
   );
 
   return `${lines.join('\n')}\n`;

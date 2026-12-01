@@ -1,0 +1,9 @@
+name: Awesome Cursor Rules MDC
+repo: https://github.com/sanjeed5/awesome-cursor-rules-mdc
+category: coding
+official: false
+agents: [cursor]
+tags: [cursor, rules, mdc, libraries]
+description:
+  en: Library-oriented Cursor .mdc rules collection with ready-to-use files under rules-mdc/, plus a generator for additional libraries.
+  zh: 面向常用库的 Cursor .mdc 规则合集，在 rules-mdc/ 下提供可直接使用的规则文件，并附带生成器。

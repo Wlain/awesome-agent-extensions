@@ -1,0 +1,9 @@
+name: Awesome Cursor Rules
+repo: https://github.com/PatrickJS/awesome-cursorrules
+category: coding
+official: false
+agents: [cursor]
+tags: [cursor, rules, mdc, collection]
+description:
+  en: Large curated collection of Cursor project rules in the modern .mdc format, organized by framework and language, ready to copy into .cursor/rules/.
+  zh: 按框架与语言整理的 Cursor 项目规则精选合集，采用现代 .mdc 格式，可直接复制到 .cursor/rules/。

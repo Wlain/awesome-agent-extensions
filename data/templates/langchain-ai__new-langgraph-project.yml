@@ -1,0 +1,9 @@
+name: New LangGraph Project
+repo: https://github.com/langchain-ai/new-langgraph-project
+category: orchestration
+official: true
+agents: [universal]
+tags: [official, langgraph, starter, python]
+description:
+  en: Official LangChain starter for a LangGraph agent project, set up to run with LangGraph Server and debug in LangGraph Studio.
+  zh: LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。

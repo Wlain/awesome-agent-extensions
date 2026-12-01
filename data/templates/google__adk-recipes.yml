@@ -1,0 +1,9 @@
+name: ADK Recipes
+repo: https://github.com/google/adk-recipes
+category: orchestration
+official: true
+agents: [universal]
+tags: [official, adk, recipes, starter]
+description:
+  en: Official Google Agent Development Kit recipes — small, runnable agent projects you can fork as a starting point for customer service, research, RAG, and other patterns.
+  zh: Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。

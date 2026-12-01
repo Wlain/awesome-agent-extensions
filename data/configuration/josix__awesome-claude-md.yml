@@ -1,0 +1,9 @@
+name: Awesome CLAUDE.md
+repo: https://github.com/josix/awesome-claude-md
+category: coding
+official: false
+agents: [claude-code]
+tags: [claude-md, collection, onboarding, templates]
+description:
+  en: Curated CLAUDE.md examples from public projects, with analyses, quality criteria, and templates for onboarding Claude Code to a codebase.
+  zh: 精选自真实开源项目的 CLAUDE.md 示例，附分析、质量标准与模板，帮助为代码库编写 Claude Code 入门说明。

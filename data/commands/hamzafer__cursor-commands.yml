@@ -1,0 +1,9 @@
+name: Cursor Commands
+repo: https://github.com/hamzafer/cursor-commands
+category: coding
+official: false
+agents: [cursor, claude-code]
+tags: [slash-commands, cursor, prompts]
+description:
+  en: Curated Cursor slash commands stored as Markdown in .cursor/commands/, with a Claude Code variant included.
+  zh: 精选的 Cursor 斜杠命令合集，以 Markdown 存放于 .cursor/commands/，并提供 Claude Code 版本。

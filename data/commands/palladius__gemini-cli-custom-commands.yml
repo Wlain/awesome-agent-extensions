@@ -1,0 +1,11 @@
+name: Gemini CLI Custom Commands
+repo: https://github.com/palladius/gemini-cli-custom-commands
+category: coding
+official: false
+agents: [gemini-cli, antigravity]
+tags: [slash-commands, gemini-cli, antigravity, extension]
+install:
+  gemini-cli: gemini extensions install https://github.com/palladius/gemini-cli-custom-commands
+description:
+  en: Community Gemini CLI and Antigravity command and skill pack, listed in the official Gemini CLI Extensions directory, covering git, GitHub, GCP, and everyday dev workflows.
+  zh: 社区维护的 Gemini CLI 与 Antigravity 命令与技能包，已收录于官方 Gemini CLI Extensions 目录，覆盖 Git、GitHub、GCP 与日常开发流程。

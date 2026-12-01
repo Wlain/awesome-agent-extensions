@@ -1,0 +1,9 @@
+name: AI Dev Tasks
+repo: https://github.com/snarktank/ai-dev-tasks
+category: orchestration
+official: false
+agents: [universal]
+tags: [prd, task-list, prompts, workflow]
+description:
+  en: Lightweight, tool-agnostic markdown prompts for creating a PRD and a step-by-step task list, so you can guide any coding agent through a feature one task at a time.
+  zh: 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。
