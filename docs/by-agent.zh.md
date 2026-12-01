@@ -232,7 +232,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -1189,7 +1189,7 @@
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Floorplan Codebase Map](https://github.com/haydenschmitty/floorplan)** | `Plugin` | 自动绘制通俗易懂的交互式代码库全景架构图，直观呈现各模块协作关系的插件。 | `Claude Code` `Codex` | — | ⭐ 7.4k<br><sub>2026-11-16</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -2413,7 +2413,7 @@
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Floorplan Codebase Map](https://github.com/haydenschmitty/floorplan)** | `Plugin` | 自动绘制通俗易懂的交互式代码库全景架构图，直观呈现各模块协作关系的插件。 | `Claude Code` `Codex` | — | ⭐ 7.4k<br><sub>2026-11-16</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -3431,7 +3431,7 @@
 | **[UZI Skill](https://github.com/wbh604/UZI-Skill)** | `Plugin` | 面向 A 股、港股与美股的量化投研插件，集成 66 位投资大师角色、180 条量化规则与 17 种机构分析方法。 | `Claude Code` `Codex` `Cursor` `OpenCode` `+1` | — | ⭐ 7.8k<br><sub>2026-11-23</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -4355,7 +4355,7 @@
 | **[UZI Skill](https://github.com/wbh604/UZI-Skill)** | `Plugin` | 面向 A 股、港股与美股的量化投研插件，集成 66 位投资大师角色、180 条量化规则与 17 种机构分析方法。 | `Claude Code` `Codex` `Cursor` `OpenCode` `+1` | — | ⭐ 7.8k<br><sub>2026-11-23</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -5258,7 +5258,7 @@
 | **[UZI Skill](https://github.com/wbh604/UZI-Skill)** | `Plugin` | 面向 A 股、港股与美股的量化投研插件，集成 66 位投资大师角色、180 条量化规则与 17 种机构分析方法。 | `Claude Code` `Codex` `Cursor` `OpenCode` `+1` | — | ⭐ 7.8k<br><sub>2026-11-23</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -6146,7 +6146,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -7030,7 +7030,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -7906,7 +7906,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -8775,7 +8775,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -9643,7 +9643,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -10502,7 +10502,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
@@ -11362,7 +11362,7 @@
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | `命令` | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
 | **[Waza](https://github.com/tw93/Waza)** | `Skill` | 将成熟工程师日常开发习惯沉淀为可执行 Agent Skills 的技能集合，适配 Claude Code、Codex 与 Cursor。 | `通用` `Claude Code` `Codex` `Cursor` | — | ⭐ 7.7k<br><sub>2026-11-18</sub> |
 | **[Shuohao Short-Drama Skills](https://github.com/eternityspring/shuohao-skills)** | `Skill` | AI 短剧制作全流程技能集，覆盖角色设定、改编大纲、场景道具、剧本创作与分镜切分。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.4k<br><sub>2026-11-09</sub> |
-| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | — | ⭐ 7.1k<br><sub>2026-11-18</sub> |
+| **[Darwin Skill Evolver](https://github.com/alchaincyf/darwin-skill)** | `Skill` | 受 Autoresearch 启发的 Skill 自主进化系统，通过评估、改进、测试与保留/回滚闭环持续优化技能表现。 | `Claude Code` `Codex` `通用` | 🔴 32/100 | ⭐ 7.1k<br><sub>2026-11-18</sub> |
 | **[Lieflat Charts](https://github.com/larashero3-dotcom/lieflat-charts)** | `Skill` | 面向 AI Agent 的数据可视化技能，将数据快速生成精致且可交互的 HTML/SVG 图表与报告。 | `通用` `Claude Code` `Codex` | — | ⭐ 7.1k<br><sub>2026-11-12</sub> |
 | **[Autoresearch Skill](https://github.com/uditgoenka/autoresearch)** | `Skill` | 受 Karpathy autoresearch 启发的自主目标迭代技能，驱动代理持续执行修改、验证与保留/回滚闭环。 | `通用` `Claude Code` `OpenCode` | — | ⭐ 6.9k<br><sub>2026-12-01</sub> |
 | **[I'm Not AI (Korean Humanizer)](https://github.com/epoko77-ai/im-not-ai)** | `Skill` | 韩语去 AI 味文本润色技能，能够检测并改写翻译腔、机械排比等 70 余种 AI 写作痕迹。 | `Claude Code` `Codex` `Gemini CLI` `GitHub Copilot` `+1` | — | ⭐ 6.9k<br><sub>2026-11-23</sub> |
