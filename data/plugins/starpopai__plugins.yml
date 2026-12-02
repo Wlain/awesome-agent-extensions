@@ -1,0 +1,12 @@
+name: Starpop
+repo: https://github.com/starpopai/plugins
+category: content-marketing
+official: false
+agents: [claude-code, codex]
+includes: [skills, mcp]
+tags: [advertising, ugc, video-ads, marketing]
+install:
+  claude-code: claude plugin install starpop --marketplace starpopai/plugins
+description:
+  en: Research winning ads and generate on-brand UGC, static and video ads, voiceovers and music through Starpop's hosted MCP server.
+  zh: 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。
