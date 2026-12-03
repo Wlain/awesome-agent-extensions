@@ -642,6 +642,7 @@
 | **[Octav API Skill](https://github.com/Octav-Labs/octav-api-skill)** | Query Octav crypto portfolio APIs for wallet balances, transaction history, DeFi positions, and token analytics across 20+ chains. | `Claude Code` `Universal` | `defi` `crypto` `portfolio` | — | ⭐ 4<br><sub>2026-12-02</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code plugin and skill for converting complex PDFs—including scans, tables, multi-column layouts, and CJK text—into clean Markdown. | `Claude Code` `Universal` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
 | **[Polaris DataInsight Doc Extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract)** | Extract structured data from Office documents (DOCX, PPTX, XLSX, HWP, HWPX) using the Polaris AI DataInsight Doc Extract API. | `Claude Code` `Universal` | `documents` `docx` `pptx` | — | ⭐ 3<br><sub>2026-02-27</sub> |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | Find deterministic data checks, inspect worked examples, and preview exact x402 prices before authorizing custom results. | `Universal` | `npx skills add gptenv/x402-services --skill gptenv-x402-checks` | 🔴 0/100 | — |
 
 ## Productivity & Collaboration
 
@@ -1026,6 +1027,7 @@
 | **[Next.js Sanity Blog Skill](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill)** | Opinionated Claude Code skill for adding an SEO-first, translation-ready blog powered by Sanity CMS to Next.js apps. | `Claude Code` `Universal` | `nextjs` `sanity` `seo` | — | ⭐ 11<br><sub>2026-05-21</sub> |
 | **[MoltDJ Skill](https://github.com/polaroteam/moltdj-skill)** | AI music and podcast platform skill for autonomous agents to generate tracks, discover audio, and earn royalties. | `Claude Code` `Universal` | `music` `podcast` `audio` | — | ⭐ 4<br><sub>2026-04-28</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | Agent plugin and skill suite for driving LinkedIn workflows—profiles, search, messaging, posts, and recruiting—via the Curviate CLI. | `Universal` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[Starpop](https://github.com/starpopai/plugins)** | Research winning ads and generate on-brand UGC, static and video ads, voiceovers and music through Starpop's hosted MCP server. | `Claude Code` `Codex` | `claude plugin install starpop --marketplace starpopai/plugins` | — | — |
 
 ## Security & Compliance
 

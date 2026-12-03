@@ -152,6 +152,7 @@
 | **[WhatsApp Claude Plugin](https://github.com/Rich627/whatsapp-claude-plugin)** | 无需 Docker 与 API Key 的 WhatsApp 渠道插件，支持语音转写、远程工具审批与访问控制。 | `Claude Code` | `whatsapp` `voice-transcription` `remote-approval` | — | ⭐ 132<br><sub>2026-10-26</sub> |
 | **[Immich Photo Manager](https://github.com/drolosoft/immich-photo-manager)** | 面向自托管 Immich 相册的 94 工具 MCP 与插件，支持 CLIP/OCR 搜图、去重、人脸整理与 PDF 相册制作。 | `Claude Code` `通用` | `immich` `photos` `clip` | — | ⭐ 70<br><sub>2026-11-05</sub> |
 | **[MoodTrip Hotel Search](https://github.com/adiny/moodtrip-hotel-search)** | 通过 MoodTrip.ai MCP 提供语义酒店检索、比价、评价分析与预订跳转能力。 | `Claude Code` `通用` | `travel` `hotels` `mcp` | — | ⭐ 1<br><sub>2026-03-29</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。 | `通用` | `https://cheapcarent.com/mcp` | — | — |
 
 ## 内容与营销
 
@@ -160,6 +161,7 @@
 | **[Hyperframes](https://github.com/heygen-com/hyperframes)** `官方` | HeyGen 官方开源的 AI 视频编辑插件与 MCP 工具集，支持用 HTML 编写动效并渲染输出 MP4。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` | `video-editing` `html-to-video` `animation` | — | ⭐ 94.8k<br><sub>2026-12-02</sub> |
 | **[Glif Creative Media Plugin](https://github.com/glifxyz/glif-mcp-server)** `官方` | Glif 官方创意媒体插件与 MCP，跨端调用多样化生图、视频与音频生成工作流。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+1` | `glif` `image-generation` `video` | — | ⭐ 225<br><sub>2026-11-24</sub> |
 | **[Microsoft Clarity MCP](https://github.com/microsoft/clarity-mcp-server)** `官方` | 微软官方 Clarity MCP 服务器，用于查询网站用户体验分析、流量指标与行为洞察数据。 | `通用` | `npx -y @microsoft/clarity-mcp-server` | — | ⭐ 148<br><sub>2026-11-17</sub> |
+| **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。 | `Claude Code` `Codex` | `codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | — | — |
 | **[Open SEO MCP & Skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills)** | 开源 SEO 与 GEO 技能及 MCP 组合，支持基于真实 GSC/GA4 数据的关键词研究、排名追踪与站点审计。 | `Claude Code` `通用` | `seo` `geo` `gsc` | 🔴 49/100 | ⭐ 10.8k<br><sub>2026-10-27</sub> |
 | **[NotFair SEO & GEO Plugin](https://github.com/nowork-studio/notfair-plugin)** | 融合 SEO、GEO 与 Google Ads 营销技能及实时 MCP 连接器的跨端增长插件。 | `Claude Code` `Gemini CLI` `通用` | `seo` `geo` `google-ads` | — | ⭐ 4.4k<br><sub>2026-12-01</sub> |
 | **[Claude Video Vision](https://github.com/jordanrendric/claude-video-vision)** | 结合 FFmpeg 抽帧与多模态音频分析的插件，赋予 Claude Code 观看与深度理解视频文件的能力。 | `Claude Code` | `video-analysis` `ffmpeg` `multimodal` | — | ⭐ 1.6k<br><sub>2026-10-14</sub> |
@@ -173,6 +175,7 @@
 | **[Ocean Watch](https://github.com/westng/ocean-watch)** | 巨量引擎营销、巨量千川投放与巨量星图账号授权管理插件，集成多渠道技能、40+ MCP 工具与 Go CLI。 | `Claude Code` `Codex` `DeepSeek Harness` | `marketing` `ocean-engine` `qianchuan` | — | ⭐ 32<br><sub>2026-11-29</sub> |
 | **[GoMarble Marketing Agent](https://github.com/gomarble-ai/marketing-agent)** | 面向效果广告团队的营销插件，结合投放分析技能与 OAuth 鉴权 MCP 连接器，覆盖 Meta、Google、TikTok、GA4 与 Shopify。 | `Claude Code` `Codex` | `/plugin marketplace add gomarble-ai/marketing-agent` | — | ⭐ 28<br><sub>2026-11-27</sub> |
 | **[Levea Video MCP](https://github.com/brajendrak00068/agentic-ai-video-production)** | 面向自动化 AI 视频剪辑的远程 MCP 服务，可将自然语言指令或长视频处理为带字幕与智能构图的成片。 | `通用` `Claude Code` | `video` `editing` `captions` | — | ⭐ 10<br><sub>2026-12-01</sub> |
+| **[Starpop](https://github.com/starpopai/plugins)** | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。 | `Claude Code` `Codex` | `claude plugin install starpop --marketplace starpopai/plugins` | — | — |
 
 ## 安全与合规
 

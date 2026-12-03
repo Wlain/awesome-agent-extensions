@@ -384,6 +384,7 @@
 | **[GoMarble Marketing Agent](https://github.com/gomarble-ai/marketing-agent)** | Paid-media marketing plugin combining ad-ops skills and OAuth-secured MCP connectors across Meta, Google, TikTok, GA4, and Shopify. | `Claude Code` `Codex` | `/plugin marketplace add gomarble-ai/marketing-agent` | — | ⭐ 28<br><sub>2026-11-27</sub> |
 | **[Growth Kit](https://github.com/kanaerulabs/growth-kit)** | Content marketing and growth automation plugin toolkit for Claude Code covering SEO, copywriting, and campaign workflows. | `Claude Code` | `marketing` `growth` `content` | — | ⭐ 15<br><sub>2026-02-02</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | Agent plugin and skill suite for driving LinkedIn workflows—profiles, search, messaging, posts, and recruiting—via the Curviate CLI. | `Universal` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[Starpop](https://github.com/starpopai/plugins)** | Research winning ads and generate on-brand UGC, static and video ads, voiceovers and music through Starpop's hosted MCP server. | `Claude Code` `Codex` | `claude plugin install starpop --marketplace starpopai/plugins` | — | — |
 
 ## Security & Compliance
 

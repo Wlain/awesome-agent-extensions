@@ -384,6 +384,7 @@
 | **[GoMarble Marketing Agent](https://github.com/gomarble-ai/marketing-agent)** | 面向效果广告团队的营销插件，结合投放分析技能与 OAuth 鉴权 MCP 连接器，覆盖 Meta、Google、TikTok、GA4 与 Shopify。 | `Claude Code` `Codex` | `/plugin marketplace add gomarble-ai/marketing-agent` | — | ⭐ 28<br><sub>2026-11-27</sub> |
 | **[Growth Kit](https://github.com/kanaerulabs/growth-kit)** | 面向 Claude Code 的内容营销与增长自动化插件套件，覆盖 SEO、文案撰写与推广工作流。 | `Claude Code` | `marketing` `growth` `content` | — | ⭐ 15<br><sub>2026-02-02</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | 基于 Curviate CLI 的 LinkedIn 自动化插件与技能套件，覆盖人脉检索、消息、发帖及招聘等工作流。 | `通用` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[Starpop](https://github.com/starpopai/plugins)** | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。 | `Claude Code` `Codex` | `claude plugin install starpop --marketplace starpopai/plugins` | — | — |
 
 ## 安全与合规
 

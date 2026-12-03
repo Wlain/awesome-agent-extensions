@@ -642,6 +642,7 @@
 | **[Octav API Skill](https://github.com/Octav-Labs/octav-api-skill)** | 调用 Octav API 查询 20+ 公链的钱包余额、交易历史、DeFi 仓位与代币分析数据。 | `Claude Code` `通用` | `defi` `crypto` `portfolio` | — | ⭐ 4<br><sub>2026-12-02</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code 插件与技能，可将扫描件、表格、多栏排版及中日韩文档等复杂 PDF 高保真转换为 Markdown。 | `Claude Code` `通用` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-09-09</sub> |
 | **[Polaris DataInsight Doc Extract](https://github.com/jacob-g-park/polaris-datainsight-doc-extract)** | 通过 Polaris AI DataInsight API 从 DOCX、PPTX、XLSX、HWP、HWPX 等办公文档中提取结构化数据。 | `Claude Code` `通用` | `documents` `docx` `pptx` | — | ⭐ 3<br><sub>2026-02-27</sub> |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。 | `通用` | `npx skills add gptenv/x402-services --skill gptenv-x402-checks` | 🔴 0/100 | — |
 
 ## 效率与协作
 
@@ -1026,6 +1027,7 @@
 | **[Next.js Sanity Blog Skill](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill)** | 面向 Next.js 项目的 Claude Code 技能，一键搭建 SEO 优先、支持多语言的 Sanity CMS 博客系统。 | `Claude Code` `通用` | `nextjs` `sanity` `seo` | — | ⭐ 11<br><sub>2026-05-21</sub> |
 | **[MoltDJ Skill](https://github.com/polaroteam/moltdj-skill)** | 面向自主 Agent 的 AI 音乐与播客平台技能，支持生成曲目、发现音频与版税激励。 | `Claude Code` `通用` | `music` `podcast` `audio` | — | ⭐ 4<br><sub>2026-04-28</sub> |
 | **[Curviate Plugin](https://github.com/Curviate/curviate-plugin)** | 基于 Curviate CLI 的 LinkedIn 自动化插件与技能套件，覆盖人脉检索、消息、发帖及招聘等工作流。 | `通用` `Claude Code` | `linkedin` `sales-navigator` `recruiting` | — | ⭐ 0<br><sub>2026-11-23</sub> |
+| **[Starpop](https://github.com/starpopai/plugins)** | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。 | `Claude Code` `Codex` | `claude plugin install starpop --marketplace starpopai/plugins` | — | — |
 
 ## 安全与合规
 

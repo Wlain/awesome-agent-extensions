@@ -119,6 +119,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "gptenv/x402-services": {
+    "score": 0,
+    "risk_score": 100,
+    "severity": "CRITICAL",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": null,
+    "scanned_at": "2026-12-03",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
   "greensock/gsap-skills": {
     "score": 2,
     "risk_score": 98,

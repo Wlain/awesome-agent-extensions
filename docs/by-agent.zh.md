@@ -6,7 +6,7 @@
 
 > 🛡️ 安全分由官方 GitHub Actions 使用 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 自动扫描生成（满分 100，越高越安全：🟢 80–100 · 🟡 50–79 · 🔴 0–49），不可手动提交。
 
-## 通用 (852)
+## 通用 (854)
 
 最佳实践：[通用 AI Agent 最佳实践 (4)](guides.zh.md#通用-ai-agent-最佳实践)
 
@@ -862,10 +862,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## Claude Code (1253)
+## Claude Code (1257)
 
 安装参考：`/plugin install <owner>/<repo>`
 
@@ -1060,6 +1062,7 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 331.4k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.2k<br><sub>2026-12-02</sub> |
 | **[Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode)** | `Plugin` | 面向团队协作的 Claude Code 多 Agent 编排插件，整合专业子代理、技能、Hooks 与并行执行工作流。 | `Claude Code` | — | ⭐ 41.2k<br><sub>2026-12-02</sub> |
@@ -2123,11 +2126,14 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
+| **[Starpop](https://github.com/starpopai/plugins)** | `Plugin` | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。<br>`claude plugin install starpop --marketplace starpopai/plugins` | `Claude Code` `Codex` | — | — |
 
-## Codex (1028)
+## Codex (1032)
 
 安装参考：`npx skills add <owner>/<repo>`
 
@@ -2308,6 +2314,7 @@
 | **[Gaffa for AI](https://github.com/GaffaAI/gaffa-for-ai)** `官方` | `Skill` | Gaffa 官方网页数据采集技能包，用于编写、调试和运行爬虫、网页抓取、截图与浏览器自动化任务。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** `官方` | `Plugin` | Kite 官方插件（托管 MCP 服务器 + 设计 Skill），让 Agent 在团队实时协作的 Kite 设计画布上绘制可编辑的图层（Frame、文本、组件、自动布局），并可将 Frame 复制为 HTML、React 或 Tailwind。<br>`/plugin marketplace add kitedotnew/kite-agent-plugins` | `Claude Code` `Codex` `Cursor` `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 331.4k<br><sub>2026-11-28</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.2k<br><sub>2026-12-02</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 28.9k<br><sub>2026-12-01</sub> |
@@ -3161,10 +3168,13 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
+| **[Starpop](https://github.com/starpopai/plugins)** | `Plugin` | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。<br>`claude plugin install starpop --marketplace starpopai/plugins` | `Claude Code` `Codex` | — | — |
 
-## Cursor (931)
+## Cursor (933)
 
 最佳实践：[Cursor 最佳实践 (4)](guides.zh.md#cursor-最佳实践)
 
@@ -4099,10 +4109,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## Gemini CLI (902)
+## Gemini CLI (904)
 
 最佳实践：[Gemini CLI 最佳实践 (3)](guides.zh.md#gemini-cli-最佳实践)
 
@@ -5008,10 +5020,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## OpenCode (891)
+## OpenCode (893)
 
 最佳实践：[OpenCode 最佳实践 (3)](guides.zh.md#opencode-最佳实践)
 
@@ -5906,10 +5920,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## Antigravity (875)
+## Antigravity (877)
 
 最佳实践：[Antigravity 最佳实践 (4)](guides.zh.md#antigravity-最佳实践)
 
@@ -6788,10 +6804,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## GitHub Copilot (880)
+## GitHub Copilot (882)
 
 最佳实践：[GitHub Copilot 最佳实践 (4)](guides.zh.md#github-copilot-最佳实践)
 
@@ -7675,10 +7693,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## Windsurf (858)
+## Windsurf (860)
 
 最佳实践：[Windsurf 最佳实践 (4)](guides.zh.md#windsurf-最佳实践)
 
@@ -8540,10 +8560,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## DeepSeek Harness (867)
+## DeepSeek Harness (869)
 
 最佳实践：[DeepSeek Harness 最佳实践 (3)](guides.zh.md#deepseek-harness-最佳实践)
 
@@ -9414,10 +9436,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## Kiro (852)
+## Kiro (854)
 
 最佳实践：[Kiro 最佳实践 (5)](guides.zh.md#kiro-最佳实践)
 
@@ -10273,10 +10297,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## Cline (852)
+## Cline (854)
 
 最佳实践：[Cline 最佳实践 (4)](guides.zh.md#cline-最佳实践)
 
@@ -11132,10 +11158,12 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
-## Pi (853)
+## Pi (855)
 
 最佳实践：[Pi 最佳实践 (4)](guides.zh.md#pi-最佳实践)
 
@@ -11992,6 +12020,8 @@
 | **[MyOG Checker MCP](https://github.com/MyOG-social/myog-checker-plugin)** | `MCP` | 本地 MCP 服务器，用于检测公开网页的 Open Graph 与 Twitter Card 元数据并报告缺失或冲突标签。<br>`npx -y myog-checker` | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-11-26</sub> |
 | **[Soloknuckle](https://github.com/z99wE/soloknuckle)** | `MCP` | 面向 AI 编码智能体的本地生产规范检查工具，提供密钥扫描、危险命令拦截、变异测试评分与不稳定测试检测。<br>`npx soloknuckle init` | `Claude Code` `Codex` `Cursor` `通用` | — | ⭐ 0<br><sub>2026-12-02</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[CheapCarRent Search](https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp)** | `MCP` | 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。<br>`https://cheapcarent.com/mcp` | `通用` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[gptenv x402 checks](https://github.com/gptenv/x402-services)** | `Skill` | 查找确定性数据检查工具、查看示例，并在授权购买自定义结果前预览确切的 x402 价格。<br>`npx skills add gptenv/x402-services --skill gptenv-x402-checks` | `通用` | 🔴 0/100 | — |
 
