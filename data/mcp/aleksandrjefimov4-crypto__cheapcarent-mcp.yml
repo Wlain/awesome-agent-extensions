@@ -1,0 +1,11 @@
+name: CheapCarRent Search
+repo: https://github.com/aleksandrjefimov4-crypto/cheapcarent-mcp
+category: productivity
+official: false
+agents: [universal]
+tags: [travel, car-rental, remote, read-only]
+install:
+  remote-url: "https://cheapcarent.com/mcp"
+description:
+  en: Read-only remote MCP server (no auth) that searches car rental offers from local rental companies with live availability and prices (list_locations, search_cars).
+  zh: 只读的远程 MCP 服务器（无需认证），可搜索本地租车公司的实时库存与价格（list_locations、search_cars）。
