@@ -1,0 +1,12 @@
+name: Eventtia MCP
+repo: https://github.com/Eventtia/connect-mcp-server
+category: productivity
+official: true
+agents: [universal]
+tags: [official, events, event-management, registrations, check-in, remote, oauth]
+install:
+  claude-code: claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp
+  remote-url: https://connect-mcp.eventtia.com/mcp
+description:
+  en: Official hosted MCP server (Streamable HTTP, OAuth 2.1) to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia.
+  zh: Eventtia 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于管理活动、参会者、报名、议程、签到与支付。
