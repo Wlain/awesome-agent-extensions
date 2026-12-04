@@ -265,7 +265,7 @@ _文档、项目管理、日历、即时通讯与日常办公协作。_
 | **[Airtable Agent Skills](https://github.com/Airtable/skills)** `官方` | `Skill` | Airtable 官方 Agent 技能包，辅助操作 Airtable 数据表结构、自动化流程与扩展开发。 | `通用` `Claude Code` | — | ⭐ 56<br><sub>2026-07-21</sub> |
 | **[Enhanciar MCP](https://github.com/enhanciar/enhanciar-mcp)** `官方` | `MCP` | Enhanciar 官方托管 MCP 服务器，基于团队的 Slack、Gmail、Drive、Notion、Jira、Linear 和 GitHub 回答问题并附来源链接，还能起草回复或工单供人审批。<br>`claude mcp add --transport http --scope user enhanciar https://enhanciar.in/enhanciar/mcp/ --header "Authorization: Bearer dh_your_key"` | `通用` | — | ⭐ 1<br><sub>2026-11-12</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
-| **[Eventtia MCP](https://github.com/Eventtia/connect-mcp-server)** `官方` | `MCP` | Eventtia 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于管理活动、参会者、报名、议程、签到与支付。<br>`claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp` | `通用` | — | — |
+| **[Eventtia MCP](https://github.com/Eventtia/connect-mcp-server)** `官方` | `MCP` | Eventtia 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于管理活动、参会者、报名、议程、签到与支付。<br>`claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp` | `通用` | 🔴 49/100 | — |
 | **[Career Ops](https://github.com/career-ops-hq/career-ops)** | `Plugin` | 本地运行的 AI 求职辅助插件与工具集，支持岗位匹配评分、ATS 简历定制、面试准备与投递追踪。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | ⭐ 86.2k<br><sub>2026-12-02</sub> |
 | **[PPT Master](https://github.com/hugohe3/ppt-master)** | `Skill` | 将文档或主题转化为原生 PowerPoint 演示文稿的 Agent 技能，支持图表、动画、配音旁白与自定义模板。 | `通用` | — | ⭐ 82.0k<br><sub>2026-12-02</sub> |
 

@@ -11,6 +11,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "eventtia/connect-mcp-server": {
+    "score": 49,
+    "risk_score": 51,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": null,
+    "scanned_at": "2026-12-04",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.7",
+    "mode": "static"
+  },
   "microsoft/playwright-mcp": {
     "score": 0,
     "risk_score": 100,
